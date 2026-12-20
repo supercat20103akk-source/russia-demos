@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>СтройШмель — Служба ремонта квартир в Нижнем Новгороде</title>
+  <meta name="description" content="Демо-концепт сайта службы ремонта квартир СтройШмель в Нижнем Новгороде. Бесплатные замеры, демонтаж, отделка стен, полы, ремонт санузлов, косметический и капитальный ремонт.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="demo-banner" role="note">
+    <div class="container demo-banner__inner">
+      <div class="demo-banner__text">
+        <span class="demo-banner__dot" aria-hidden="true"></span>
+        <span>Демо-концепт, не официальный сайт. Удалим по первой просьбе.</span>
+      </div>
+      <a class="demo-banner__link" href="https://2gis.ru/n_novgorod/firm/70000001120170472" target="_blank" rel="noopener noreferrer">
+        Источник: 2ГИС
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="СтройШмель — наверх">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <rect x="2" y="2" width="28" height="28" rx="4" fill="currentColor"/>
+            <path d="M9 12H23M9 16H19M9 20H23" stroke="#D97706" stroke-width="2.5" stroke-linecap="square"/>
+            <rect x="21" y="14.75" width="2.5" height="2.5" fill="#F4F3EF"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">СтройШмель</span>
+          <span class="brand__sub">Нижний Новгород</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#services">Услуги</a>
+        <a href="#brief">Заявка</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone tabular" href="tel:+79200089457">+7 (920) 008-94-57</a>
+        <a class="btn btn--primary btn--sm" href="#brief">Список работ</a>
+      </div>
+
+      <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileMenu" aria-label="Открыть меню">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7H20M4 12H20M4 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <div class="container mobile-menu__inner">
+        <a href="#services">Услуги и работы</a>
+        <a href="#brief">Список работ для заявки</a>
+        <a href="#advantages">Что отмечают клиенты</a>
+        <a href="#reviews">Отзывы из 2ГИС</a>
+        <a href="#contacts">Контакты и график</a>
+        <div class="mobile-menu__actions">
+          <a class="btn btn--primary" href="tel:+79200089457">Позвонить: +7 (920) 008-94-57</a>
+          <a class="btn btn--outline" href="https://vk.ru/stroyshmel" target="_blank" rel="noopener noreferrer">Написать ВКонтакте</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__grid"></div>
+        <div class="hero__glow" id="heroGlow"></div>
+        <div class="hero__orb hero__orb--one"></div>
+        <div class="hero__orb hero__orb--two"></div>
+      </div>
+
+      <div class="container hero__layout">
+        <div class="hero__content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow__bar" aria-hidden="true"></span>
+            <span>Служба ремонта квартир</span>
+          </div>
+
+          <h1 class="hero__title">
+            Ремонт квартир<br>
+            <span class="hero__title-accent">точно по делу</span><br>
+            и в срок
+          </h1>
+
+          <p class="hero__lead">
+            Демонтаж, отделка стен, полы, ремонт санузлов, косметический и капитальный ремонт квартир, домов и таунхаусов в Нижнем Новгороде.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary btn--lg" href="tel:+79200089457">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 3.5h3l1.3 3.5-1.8 1.5a11 11 0 0 0 4.5 4.5l1.5-1.8 3.5 1.3v3a1.5 1.5 0 0 1-1.6 1.5A14.5 14.5 0 0 1 3 5.1 1.5 1.5 0 0 1 4.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+              Позвонить
+            </a>
+            <button class="btn btn--surface btn--lg" type="button" data-copy-phone="+7 (920) 008-94-57">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <rect x="7" y="7" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M4.5 13H4a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 4 3h7a1.5 1.5 0 0 1 1.5 1.5V5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+              Скопировать номер
+            </button>
+            <a class="btn btn--ghost btn--lg" href="https://vk.ru/stroyshmel" target="_blank" rel="noopener noreferrer">
+              ВКонтакте
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero__card reveal" data-reveal-delay="120" aria-label="Ключевая информация">
+          <div class="hero-card__top">
+            <span class="hero-card__label">Рейтинг в 2ГИС</span>
+            <a class="hero-card__source" href="https://2gis.ru/n_novgorod/firm/70000001120170472" target="_blank" rel="noopener noreferrer">
+              Открыть карточку
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-card__rating">
+            <span class="hero-card__score tabular">5.0</span>
+            <div class="hero-card__stars-wrap">
+              <div class="stars" aria-label="5 из 5">
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.8l2.5 5.1 5.6.8-4 4 1 5.5L10 14.6l-5.1 2.6 1-5.5-4-4 5.6-.8L10 1.8Z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.8l2.5 5.1 5.6.8-4 4 1 5.5L10 14.6l-5.1 2.6 1-5.5-4-4 5.6-.8L10 1.8Z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.8l2.5 5.1 5.6.8-4 4 1 5.5L10 14.6l-5.1 2.6 1-5.5-4-4 5.6-.8L10 1.8Z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.8l2.5 5.1 5.6.8-4 4 1 5.5L10 14.6l-5.1 2.6 1-5.5-4-4 5.6-.8L10 1.8Z"/></svg>
+                <svg viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M10 1.8l2.5 5.1 5.6.8-4 4 1 5.5L10 14.6l-5.1 2.6 1-5.5-4-4 5.6-.8L10 1.8Z"/></svg>
+              </div>
+              <span class="hero-card__count tabular">На основе 7 отзывов</span>
+            </div>
+          </div>
+
+          <div class="hero-card__divider"></div>
+
+          <dl class="hero-card__facts">
+            <div class="fact-row">
+              <dt>Город</dt>
+              <dd>Нижний Новгород</dd>
+            </div>
+            <div class="fact-row">
+              <dt>График работы</dt>
+              <dd class="tabular">Ежедневно с 08:00 до 20:00</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Замеры</dt>
+              <dd><span class="badge-amber">Бесплатно</span></dd>
+            </div>
+            <div class="fact-row">
+              <dt>Телефон</dt>
+              <dd><a class="fact-phone tabular" href="tel:+79200089457">+7 (920) 008-94-57</a></dd>
+            </div>
+          </dl>
+
+          <a class="hero-card__cta" href="#brief">
+            Собрать список работ для заявки
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </aside>
+      </div>
+    </section>
+
+    <div class="marquee" aria-label="Виды работ">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Демонтаж</span><i class="marquee__sep" aria-hidden="true"></i>
+          <span>Отделка стен</span><i class="marquee__sep" aria-hidden="true"></i>
+          <span>Полы</span><i class="marquee__sep" aria-hidden="true"></i>
+          <span>Ремонт санузлов</span><i class="marquee__sep" aria-hidden="true"></i>
+          <span>Косметический ремонт</span><i class="marquee__sep" aria-hidden="true"></i>
+          <span>Капитальный ремонт квартир, домов и таунхаусов</span><i class="marquee__sep" aria-hidden="true"></i>
+          <span>Замеры — бесплатно</span><i class="marquee__sep" aria-hidden="true"></i>
+        </div>
+        <div class="marquee__group" aria-hidden="true">
+          <span>Демонтаж</span><i class="marquee__sep"></i>
+          <span>Отделка стен</span><i class="marquee__sep"></i>
+          <span>Полы</span><i class="marquee__sep"></i>
+          <span>Ремонт санузлов</span><i class="marquee__sep"></i>
+          <span>Косметический ремонт</span><i class="marquee__sep"></i>
+          <span>Капитальный ремонт квартир, домов и таунхаусов</span><i class="marquee__sep"></i>
+          <span>Замеры — бесплатно</span><i class="marquee__sep"></i>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--advantages" id="advantages">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index tabular">01</span>
+            <h2 class="section-title">Что отмечают заказчики</h2>
+          </div>
+          <p class="section-desc">
+            Ключевые факты из открытых отзывов о работе «СтройШмель» в 2ГИС.
+          </p>
+        </div>
+
+        <div class="advantages-grid">
+          <article class="adv-card reveal">
+            <div class="adv-card__num tabular">01</div>
+            <div class="adv-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M4 4h7v7H4V4Zm9 0h7v7h-7V4ZM4 13h7v7H4v-7Zm9 0h7v7h-7v-7Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="adv-card__title">Аккуратная плитка и запилы</h3>
+            <p class="adv-card__text">Хвалят аккуратную укладку плитки и керамогранита (включая запилы углов).</p>
+          </article>
+
+          <article class="adv-card reveal" data-reveal-delay="80">
+            <div class="adv-card__num tabular">02</div>
+            <div class="adv-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M12 7.5V12L15 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="adv-card__title">Точно в срок</h3>
+            <p class="adv-card__text">Отмечают соблюдение сроков и сдачу объектов раньше срока.</p>
+          </article>
+
+          <article class="adv-card reveal" data-reveal-delay="160">
+            <div class="adv-card__num tabular">03</div>
+            <div class="adv-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none">
+                <path d="M6 4h12v16l-3-2-3 2-3-2-3 2V4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                <path d="M9 9h6M9 13h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <h3 class="adv-card__title">Прозрачные расчёты</h3>
+            <p class="adv-card__text">Подчёркивают прозрачные расчёты без скрытых платежей и доплат.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--services" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index tabular">02</span>
+            <h2 class="section-title">Услуги и направления работ</h2>
+          </div>
+          <p class="section-desc">
+            Выберите нужные позиции — они автоматически попадут в список работ для заявки ниже.
+          </p>
+        </div>
+
+        <div class="services-toolbar reveal">
+          <label class="search-field" for="serviceSearch">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.6"/>
+              <path d="M13.5 13.5L17 17" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+            <input type="search" id="serviceSearch" placeholder="Поиск по услугам..." autocomplete="off">
+            <button type="button" class="search-clear" id="searchClear" aria-label="Очистить поиск" hidden>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M4.5 4.5L11.5 11.5M11.5 4.5L4.5 11.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </label>
+
+          <div class="filter-chips" role="tablist" aria-label="Фильтр услуг">
+            <button class="chip is-active" type="button" data-filter="all" role="tab" aria-selected="true">Все (7)</button>
+            <button class="chip" type="button" data-filter="prep" role="tab" aria-selected="false">Подготовка и замер</button>
+            <button class="chip" type="button" data-filter="finish" role="tab" aria-selected="false">Отделка и санузлы</button>
+            <button class="chip" type="button" data-filter="full" role="tab" aria-selected="false">Ремонт целиком</button>
+          </div>
+        </div>
+
+        <div class="services-meta reveal">
+          <span id="servicesCount" class="tabular">Показано: 7 из 7</span>
+          <a href="#brief" class="services-meta__link">
+            Выбрано для заявки: <strong id="selectedInlineCount" class="tabular">0</strong>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="services-list" id="servicesList"></div>
+
+        <div class="services-empty" id="servicesEmpty" hidden>
+          <p>По вашему запросу ничего не найдено.</p>
+          <button class="btn btn--outline btn--sm" type="button" id="resetFiltersBtn">Сбросить фильтр</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--brief" id="brief">
+      <div class="container">
+        <div class="brief-panel reveal">
+          <div class="brief-panel__left">
+            <span class="section-index section-index--light tabular">03</span>
+            <h2 class="brief-panel__title">Список работ для заявки</h2>
+            <p class="brief-panel__lead">
+              Отметьте нужные работы — мы соберём готовый текст для звонка или сообщения ВКонтакте.
+            </p>
+
+            <div class="brief-checklist" id="briefChecklist"></div>
+          </div>
+
+          <div class="brief-panel__right">
+            <div class="brief-output-card">
+              <div class="brief-output-card__head">
+                <span>Готовый текст обращения</span>
+                <button type="button" class="brief-clear" id="clearBriefBtn" hidden>Очистить</button>
+              </div>
+              <pre class="brief-preview" id="briefPreview"></pre>
+
+              <div class="brief-actions">
+                <button class="btn btn--primary" type="button" id="copyBriefBtn">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="7" y="7" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.6"/>
+                    <path d="M4.5 13H4a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 4 3h7a1.5 1.5 0 0 1 1.5 1.5V5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                  Скопировать список
+                </button>
+                <a class="btn btn--surface" href="https://vk.ru/stroyshmel" target="_blank" rel="noopener noreferrer">
+                  Открыть ВКонтакте
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <a class="btn btn--dark-outline" href="tel:+79200089457">
+                  Позвонить
+                </a>
+              </div>
+              <p class="brief-note tabular">
+                Телефон для уточнения стоимости: <a href="tel:+79200089457">+7 (920) 008-94-57</a>
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--reviews" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index tabular">04</span>
+            <h2 class="section-title">Отзывы клиентов</h2>
+          </div>
+          <div class="reviews-summary">
+            <span class="reviews-summary__score tabular">5.0</span>
+            <span class="reviews-summary__text tabular">7 отзывов в 2ГИС</span>
+          </div>
+        </div>
+
+        <div class="reviews-layout reveal">
+          <div class="reviews-tabs" role="tablist" aria-label="Темы отзывов" id="reviewsTabs"></div>
+
+          <div class="review-stage">
+            <div class="review-card" id="reviewCard" role="tabpanel" aria-live="polite">
+              <div class="review-card__top">
+                <span class="review-card__counter tabular" id="reviewCounter">01 / 03</span>
+                <span class="review-card__badge">Пересказ отзыва · 2ГИС</span>
+              </div>
+              <h3 class="review-card__topic" id="reviewTopic"></h3>
+              <blockquote class="review-card__text" id="reviewText"></blockquote>
+              <div class="review-card__foot">
+                <a class="review-card__source" href="https://2gis.ru/n_novgorod/firm/70000001120170472" target="_blank" rel="noopener noreferrer">
+                  Читать отзывы на 2ГИС
+                  <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <div class="review-arrows">
+                  <button type="button" class="icon-btn" id="prevReviewBtn" aria-label="Предыдущий отзыв">
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M12.5 5L7.5 10L12.5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <button type="button" class="icon-btn" id="nextReviewBtn" aria-label="Следующий отзыв">
+                    <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contacts" id="contacts">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="section-index tabular">05</span>
+            <h2 class="section-title">Контакты и связь</h2>
+          </div>
+          <p class="section-desc">
+            Уточнить сроки, стоимость работ и договориться о бесплатном замере можно по телефону или ВКонтакте.
+          </p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="contact-card contact-card--main reveal">
+            <span class="contact-card__label">Телефон</span>
+            <a class="contact-card__phone tabular" href="tel:+79200089457">+7 (920) 008-94-57</a>
+            <p class="contact-card__hours tabular">Ежедневно с 08:00 до 20:00</p>
+            <div class="contact-card__actions">
+              <a class="btn btn--primary" href="tel:+79200089457">Позвонить</a>
+              <button class="btn btn--surface" type="button" data-copy-phone="+7 (920) 008-94-57">Скопировать номер</button>
+            </div>
+          </div>
+
+          <div class="contact-card reveal" data-reveal-delay="80">
+            <span class="contact-card__label">Территория работы</span>
+            <h3 class="contact-card__value">Нижний Новгород</h3>
+            <p class="contact-card__sub">Подробную карточку организации и отзывы смотрите в 2ГИС.</p>
+            <div class="contact-card__actions">
+              <a class="btn btn--outline" href="https://2gis.ru/n_novgorod/firm/70000001120170472" target="_blank" rel="noopener noreferrer">
+                Открыть в 2ГИС
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <button class="btn btn--ghost-dark" type="button" data-copy-text="Нижний Новгород" data-copy-label="Город скопирован">Скопировать</button>
+            </div>
+          </div>
+
+          <div class="contact-card reveal" data-reveal-delay="160">
+            <span class="contact-card__label">Сообщество</span>
+            <h3 class="contact-card__value">ВКонтакте</h3>
+            <p class="contact-card__sub">Официальная страница службы ремонта «СтройШмель».</p>
+            <div class="contact-card__actions">
+              <a class="btn btn--outline" href="https://vk.ru/stroyshmel" target="_blank" rel="noopener noreferrer">
+                Перейти в ВК
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>СтройШмель</strong>
+        <span>Служба ремонта квартир · Нижний Новгород</span>
+      </div>
+      <div class="footer-meta">
+        <span>Демо-концепт, не официальный сайт. Удалим по первой просьбе.</span>
+        <a href="https://2gis.ru/n_novgorod/firm/70000001120170472" target="_blank" rel="noopener noreferrer">Данные из 2ГИС</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" aria-label="Быстрые действия">
+    <a class="mobile-dock__btn mobile-dock__btn--primary" href="tel:+79200089457">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <path d="M4.5 3.5h3l1.3 3.5-1.8 1.5a11 11 0 0 0 4.5 4.5l1.5-1.8 3.5 1.3v3a1.5 1.5 0 0 1-1.6 1.5A14.5 14.5 0 0 1 3 5.1 1.5 1.5 0 0 1 4.5 3.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>
+      Позвонить
+    </a>
+    <a class="mobile-dock__btn" href="#brief">
+      Список работ
+      <span class="mobile-dock__badge tabular" id="dockCount">0</span>
+    </a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+      <circle cx="9" cy="9" r="7.5" stroke="currentColor" stroke-width="1.5"/>
+      <path d="M5.8 9.2L7.9 11.3L12.3 6.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <span id="toastText">Скопировано</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

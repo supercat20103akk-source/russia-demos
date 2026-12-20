@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Ветка — цветочный магазин в Краснодаре (демо-концепт)</title>
+  <meta name="description" content="Демо-концепт сайта цветочного магазина «Ветка» в Краснодаре, ул. Ставропольская, 224. Каталог букетов с ценами, лист заказа, отзывы и контакты из 2ГИС.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <!-- Индикатор прогресса чтения -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Обязательная демо-плашка -->
+  <div class="demo-banner" role="region" aria-label="Уведомление о демо-концепте">
+    <div class="container demo-banner__inner">
+      <p class="demo-banner__text">Демо-концепт, не официальный сайт. Удалим по первой просьбе.</p>
+      <a class="demo-banner__link" href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">
+        <span>Источник данных: 2ГИС</span>
+        <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Ветка — наверх">
+        <svg class="brand__mark" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <path d="M14 24C14 17 14 11 19 5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+          <path d="M14 18C10 17 7.5 14 7 10.5C10.5 10.5 13 12.8 14 16" stroke="currentColor" stroke-width="1.25" stroke-linejoin="round"/>
+          <path d="M15.2 12.8C18.8 12.5 21.4 10.4 22.5 7.3C19.2 7.1 16.6 8.8 15.2 11.7" stroke="#56725B" stroke-width="1.25" stroke-linejoin="round"/>
+          <circle cx="19.3" cy="4.6" r="1.9" fill="#8C2D42"/>
+        </svg>
+        <span class="brand__name">Ветка</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#catalog" data-nav="catalog">Каталог</a>
+        <a href="#reviews" data-nav="reviews">Отзывы</a>
+        <a href="#contacts" data-nav="contacts">Контакты</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-phone tabular" href="tel:+79180400505">+7 918 040-05-05</a>
+        <button class="order-trigger" type="button" id="openOrderBtn" aria-controls="orderPanel">
+          <svg class="icon icon--sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 6.5H15L14 16.5H6L5 6.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+            <path d="M7.5 6.5V5C7.5 3.62 8.62 2.5 10 2.5C11.38 2.5 12.5 3.62 12.5 5V6.5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+          </svg>
+          <span>Лист заказа</span>
+          <span class="order-trigger__badge tabular" id="headerOrderCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero__aura" aria-hidden="true"></div>
+      <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="hero__meta-row">
+            <span class="eyebrow">Краснодар · м-н Черёмушки</span>
+            <span class="hero__hours">
+              <span class="status-dot" aria-hidden="true"></span>
+              Ежедневно с 08:00 до 22:00
+            </span>
+          </div>
+
+          <h1 class="hero__title">
+            Ветка
+            <span class="hero__subtitle">Цветочный магазин и&nbsp;флористика</span>
+          </h1>
+
+          <p class="hero__lead">
+            Букеты из кустовых и&nbsp;пионовидных роз, гортензий, альстромерий и&nbsp;хризантем.
+            Удобный подбор под бюджет и&nbsp;заказ с&nbsp;доставкой по&nbsp;Краснодару.
+          </p>
+
+          <div class="hero__cta-row">
+            <a class="btn btn--primary" href="#catalog">
+              <span>Выбрать букет</span>
+              <svg class="icon icon--sm btn__arrow" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 10H15.5M15.5 10L11 5.5M15.5 10L11 14.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--ghost tabular" href="tel:+79180400505">
+              <svg class="icon icon--sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M4.5 3.5H7.7L9.1 7L7.1 8.4C8.05 10.4 9.6 11.95 11.6 12.9L13 10.9L16.5 12.3V15.5C16.5 16.05 16.05 16.5 15.5 16.5C8.87 16.5 3.5 11.13 3.5 4.5C3.5 3.95 3.95 3.5 4.5 3.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+              </svg>
+              <span>+7 918 040-05-05</span>
+            </a>
+          </div>
+
+          <div class="hero__address-strip">
+            <svg class="icon icon--sm hero__pin" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M10 17.5C10 17.5 15.5 12.65 15.5 8.5C15.5 5.46 13.04 3 10 3C6.96 3 4.5 5.46 4.5 8.5C4.5 12.65 10 17.5 10 17.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+              <circle cx="10" cy="8.5" r="2" stroke="currentColor" stroke-width="1.35"/>
+            </svg>
+            <span class="hero__address-text">Ставропольская ул., 224, 1 этаж · Университет (2 мин, 200 м)</span>
+            <button class="inline-copy" type="button" data-copy="Ставропольская улица, 224, 1 этаж, Черёмушки м-н, Центральный округ, Краснодар, 350040" data-label="Адрес скопирован" aria-label="Скопировать адрес">
+              <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.2" stroke="currentColor" stroke-width="1.3"/>
+                <path d="M10.5 5.5V4.2C10.5 3.54 9.96 3 9.3 3H4.2C3.54 3 3 3.54 3 4.2V9.3C3 9.96 3.54 10.5 4.2 10.5H5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+              </svg>
+              <span>Копировать</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Редакционная карточка-сводка из реальных данных 2ГИС -->
+        <aside class="hero-card reveal" style="--delay: 120ms" aria-label="Краткая сводка о магазине из 2ГИС">
+          <div class="hero-card__top">
+            <span class="hero-card__source">Данные карточки 2ГИС</span>
+            <span class="hero-card__city">Краснодар</span>
+          </div>
+
+          <div class="hero-card__rating-row">
+            <span class="hero-card__rating tabular">4.8</span>
+            <div class="hero-card__rating-meta">
+              <div class="rating-stars" aria-label="Рейтинг 4.8 из 5">
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+              </div>
+              <span class="hero-card__count tabular">18 оценок</span>
+            </div>
+          </div>
+
+          <dl class="hero-card__list">
+            <div class="hero-card__item">
+              <dt>Витрина в 2ГИС</dt>
+              <dd class="tabular">8 букетов · от 1 950 ₽ до 8 950 ₽</dd>
+            </div>
+            <div class="hero-card__item">
+              <dt>Режим работы</dt>
+              <dd>Ежедневно, 08:00–22:00</dd>
+            </div>
+            <div class="hero-card__item">
+              <dt>Оплата</dt>
+              <dd>Карта, наличные, банк, QR-код</dd>
+            </div>
+          </dl>
+
+          <div class="hero-card__actions">
+            <a class="hero-card__link" href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">
+              <span>Открыть в 2ГИС</span>
+              <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <div class="hero-card__socials">
+              <a href="https://t.me/vetka_flowers_krasnodar" target="_blank" rel="noopener noreferrer">Telegram</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://wa.me/79180400505" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+              <span aria-hidden="true">·</span>
+              <a href="https://vk.ru/vetkastav224" target="_blank" rel="noopener noreferrer">VK</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Ненавязчивая бегущая строка с реальными позициями и фактами -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Кустовые пионовидные розы</span>
+        <span class="marquee__dot"></span>
+        <span>Голубая гортензия</span>
+        <span class="marquee__dot"></span>
+        <span>Альстромерии и хризантемы</span>
+        <span class="marquee__dot"></span>
+        <span>Подбор букета под бюджет</span>
+        <span class="marquee__dot"></span>
+        <span>Доставка по Краснодару</span>
+        <span class="marquee__dot"></span>
+        <span>Оплата по QR-коду и картой</span>
+        <span class="marquee__dot"></span>
+        <span>Кустовые пионовидные розы</span>
+        <span class="marquee__dot"></span>
+        <span>Голубая гортензия</span>
+        <span class="marquee__dot"></span>
+        <span>Альстромерии и хризантемы</span>
+        <span class="marquee__dot"></span>
+        <span>Подбор букета под бюджет</span>
+        <span class="marquee__dot"></span>
+        <span>Доставка по Краснодару</span>
+        <span class="marquee__dot"></span>
+        <span>Оплата по QR-коду и картой</span>
+        <span class="marquee__dot"></span>
+      </div>
+    </div>
+
+    <!-- Реальные акценты из отзывов (praise) -->
+    <section class="highlights" aria-label="Что отмечают покупатели в 2ГИС">
+      <div class="container">
+        <div class="highlights__grid">
+          <article class="highlight-item reveal" style="--delay: 0ms">
+            <span class="highlight-item__num tabular">01</span>
+            <p class="highlight-item__text">Оперативный подбор букетов под бюджет и&nbsp;быстрая обратная связь</p>
+          </article>
+          <article class="highlight-item reveal" style="--delay: 80ms">
+            <span class="highlight-item__num tabular">02</span>
+            <p class="highlight-item__text">Большой выбор цветов и&nbsp;аккуратное оформление</p>
+          </article>
+          <article class="highlight-item reveal" style="--delay: 160ms">
+            <span class="highlight-item__num tabular">03</span>
+            <p class="highlight-item__text">Удобная организация доставки по&nbsp;городу</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог + Лист заказа -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Витрина по данным 2ГИС</span>
+            <h2 class="section-title">Каталог букетов</h2>
+          </div>
+          <p class="section-note">
+            Актуальные позиции и&nbsp;ориентиры цен. Добавьте букеты в&nbsp;«Лист заказа», чтобы быстро подсчитать сумму и&nbsp;скопировать заявку для мессенджера.
+          </p>
+        </div>
+
+        <div class="catalog-layout">
+          <div class="catalog-main">
+            <!-- Поиск, фильтры и сортировка -->
+            <div class="catalog-controls reveal" role="search" aria-label="Поиск и фильтр букетов">
+              <label class="search-field">
+                <svg class="icon icon--sm search-field__icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                  <circle cx="9" cy="9" r="5.5" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M13.2 13.2L16.8 16.8" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+                <input id="searchInput" type="search" placeholder="Поиск по названию: розы, гортензия, альстромерии…" autocomplete="off">
+                <button class="search-field__clear" id="clearSearchBtn" type="button" hidden aria-label="Очистить поиск">
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                </button>
+              </label>
+
+              <div class="controls-bottom">
+                <div class="filter-chips" id="filterChips" role="tablist" aria-label="Фильтр букетов">
+                  <button class="chip is-active" type="button" data-filter="all" role="tab" aria-selected="true">Все</button>
+                  <button class="chip" type="button" data-filter="roses" role="tab" aria-selected="false">Розы</button>
+                  <button class="chip" type="button" data-filter="under3k" role="tab" aria-selected="false">До 3 000 ₽</button>
+                  <button class="chip" type="button" data-filter="mid" role="tab" aria-selected="false">3 000–5 000 ₽</button>
+                  <button class="chip" type="button" data-filter="over5k" role="tab" aria-selected="false">От 5 000 ₽</button>
+                </div>
+
+                <label class="sort-field">
+                  <span class="sr-only">Сортировка</span>
+                  <select id="sortSelect" aria-label="Сортировка букетов">
+                    <option value="default">По порядку</option>
+                    <option value="price-asc">Сначала дешевле</option>
+                    <option value="price-desc">Сначала дороже</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+
+            <div class="catalog-status">
+              <span id="catalogCount" class="tabular">Показано: 8 из 8</span>
+              <button class="link-reset" id="resetFiltersBtn" type="button" hidden>Сбросить фильтры</button>
+            </div>
+
+            <div class="bouquet-grid" id="bouquetGrid" aria-live="polite">
+              <!-- Рендерится через app.js строго из 8 реальных букетов -->
+            </div>
+
+            <div class="empty-state" id="emptyState" hidden>
+              <svg class="empty-state__icon" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path d="M20 34V18M20 26C14 25 10 20 10 14C15 14 19 18 20 23M20 21C25 20 29 16 30 10C25 10 21 13 20 18" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <p class="empty-state__title">По этому запросу букеты не найдены</p>
+              <p class="empty-state__text">Попробуйте другое слово или сбросьте фильтры, чтобы увидеть все 8 позиций.</p>
+              <button class="btn btn--ghost btn--sm" type="button" id="emptyResetBtn">Показать все букеты</button>
+            </div>
+          </div>
+
+          <!-- Боковой Лист заказа (на мобильном открывается как drawer) -->
+          <aside class="order-panel" id="orderPanel" aria-label="Лист заказа">
+            <div class="order-panel__backdrop" id="orderBackdrop"></div>
+            <div class="order-panel__sheet">
+              <div class="order-panel__head">
+                <div>
+                  <span class="eyebrow">Калькулятор заявки</span>
+                  <h3 class="order-panel__title">Лист заказа</h3>
+                </div>
+                <button class="order-panel__close" type="button" id="closeOrderBtn" aria-label="Закрыть лист заказа">
+                  <svg class="icon icon--sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="order-panel__body">
+                <div id="orderEmpty" class="order-empty">
+                  <p>Выберите букеты из каталога слева — здесь посчитается итоговая сумма и&nbsp;сформируется текст для отправки флористу.</p>
+                </div>
+
+                <ul class="order-list" id="orderList" hidden></ul>
+
+                <label class="order-note" for="orderComment">
+                  <span>Пожелание к заказу (необязательно)</span>
+                  <textarea id="orderComment" rows="2" placeholder="Например: оттенок упаковки, время доставки или вопрос о наличии"></textarea>
+                </label>
+              </div>
+
+              <div class="order-panel__footer">
+                <div class="order-total">
+                  <span>Предварительная сумма</span>
+                  <strong class="order-total__sum tabular" id="orderTotal">0 ₽</strong>
+                </div>
+                <p class="order-disclaimer">Точную стоимость, наличие и&nbsp;условия доставки уточните при подтверждении в&nbsp;магазине.</p>
+
+                <button class="btn btn--wine btn--block" type="button" id="copyOrderBtn">
+                  <svg class="icon icon--sm" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                    <rect x="7" y="7" width="9" height="9" rx="1.5" stroke="currentColor" stroke-width="1.4"/>
+                    <path d="M13 7V5.2C13 4.54 12.46 4 11.8 4H5.2C4.54 4 4 4.54 4 5.2V11.8C4 12.46 4.54 13 5.2 13H7" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                  </svg>
+                  <span>Скопировать заказ</span>
+                </button>
+
+                <div class="order-channels" aria-label="Отправить в мессенджер">
+                  <a class="channel-btn" href="https://t.me/vetka_flowers_krasnodar" target="_blank" rel="noopener noreferrer" data-channel="Telegram">
+                    Telegram
+                  </a>
+                  <a class="channel-btn" href="https://wa.me/79180400505" target="_blank" rel="noopener noreferrer" data-channel="WhatsApp">
+                    WhatsApp
+                  </a>
+                  <a class="channel-btn" href="https://vk.ru/vetkastav224" target="_blank" rel="noopener noreferrer" data-channel="ВКонтакте">
+                    VK
+                  </a>
+                </div>
+
+                <button class="order-clear" type="button" id="clearOrderBtn" hidden>Очистить лист</button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы (пересказ без имён авторов, со ссылкой на 2ГИС) -->
+    <section class="reviews-section" id="reviews">
+      <div class="container reviews-grid">
+        <div class="reviews-summary reveal">
+          <span class="eyebrow">Репутация на карте</span>
+          <div class="rating-lockup">
+            <span class="rating-lockup__value tabular">4.8</span>
+            <div class="rating-lockup__meta">
+              <div class="rating-stars" aria-label="Оценка 4.8 из 5">
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+                <svg viewBox="0 0 18 18" fill="currentColor" aria-hidden="true"><path d="M9 1.8l2.2 4.5 5 .7-3.6 3.5.9 5-4.5-2.4-4.5 2.4.9-5L1.8 7l5-.7L9 1.8z"/></svg>
+              </div>
+              <span class="tabular">18 оценок в 2ГИС</span>
+            </div>
+          </div>
+          <p class="reviews-summary__note">
+            Ниже — краткий пересказ позитивных отзывов без указания имён авторов. Все отзывы доступны в карточке компании.
+          </p>
+          <a class="link-arrow" href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">
+            <span>Открыть отзывы в 2ГИС</span>
+            <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="review-reader reveal" style="--delay: 100ms" aria-live="polite">
+          <div class="review-reader__tabs" role="tablist" aria-label="Темы отзывов">
+            <button class="review-tab is-active" type="button" data-review-idx="0" role="tab" aria-selected="true">Подбор букета и доставка</button>
+            <button class="review-tab" type="button" data-review-idx="1" role="tab" aria-selected="false">Работа флориста и упаковка</button>
+          </div>
+
+          <figure class="review-card" id="reviewCard">
+            <div class="review-card__topic" id="reviewTopic">Подбор букета и доставка</div>
+            <blockquote class="review-card__text" id="reviewText">
+              Отмечают быстрые ответы, помощь в подборе букета под бюджет, хороший ассортимент, свежие цветы и удобный дистанционный заказ с доставкой.
+            </blockquote>
+            <figcaption class="review-card__footer">
+              <span class="review-card__source">Пересказ отзыва · <a href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">2ГИС</a></span>
+              <div class="review-nav">
+                <span class="review-nav__counter tabular" id="reviewCounter">1 / 2</span>
+                <button class="icon-circle" type="button" id="prevReviewBtn" aria-label="Предыдущий отзыв">
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M10 3.5L5.5 8L10 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <button class="icon-circle" type="button" id="nextReviewBtn" aria-label="Следующий отзыв">
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M6 3.5L10.5 8L6 12.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="contacts-section" id="contacts">
+      <div class="container">
+        <div class="contacts-grid">
+          <div class="contacts-primary reveal">
+            <span class="eyebrow eyebrow--light">Краснодар · 1 этаж</span>
+            <h2 class="contacts-primary__title">Как связаться и&nbsp;найти магазин</h2>
+
+            <div class="contact-block">
+              <span class="contact-block__label">Телефон</span>
+              <div class="contact-block__row">
+                <a class="contact-block__phone tabular" href="tel:+79180400505">+7 918 040-05-05</a>
+                <button class="copy-pill copy-pill--light" type="button" data-copy="+79180400505" data-label="Телефон скопирован">
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.2" stroke="currentColor" stroke-width="1.3"/>
+                    <path d="M10.5 5.5V4.2C10.5 3.54 9.96 3 9.3 3H4.2C3.54 3 3 3.54 3 4.2V9.3C3 9.96 3.54 10.5 4.2 10.5H5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                  </svg>
+                  <span>Копировать</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-block">
+              <span class="contact-block__label">Адрес</span>
+              <p class="contact-block__address">Ставропольская улица, 224, 1 этаж, Черёмушки м-н, Центральный округ, Краснодар, 350040</p>
+              <p class="contact-block__landmark">Ориентир: Университет (2 мин, 200 м)</p>
+              <div class="contact-block__actions">
+                <a class="btn btn--route" href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">
+                  <span>Открыть в 2ГИС / Построить маршрут</span>
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </a>
+                <button class="copy-pill copy-pill--light" type="button" data-copy="Ставропольская улица, 224, 1 этаж, Черёмушки м-н, Центральный округ, Краснодар, 350040" data-label="Адрес скопирован">
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <rect x="5.5" y="5.5" width="7.5" height="7.5" rx="1.2" stroke="currentColor" stroke-width="1.3"/>
+                    <path d="M10.5 5.5V4.2C10.5 3.54 9.96 3 9.3 3H4.2C3.54 3 3 3.54 3 4.2V9.3C3 9.96 3.54 10.5 4.2 10.5H5.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/>
+                  </svg>
+                  <span>Скопировать адрес</span>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="contacts-secondary reveal" style="--delay: 100ms">
+            <div class="info-tile">
+              <span class="info-tile__label">Режим работы</span>
+              <p class="info-tile__value">Ежедневно с 08:00 до 22:00</p>
+            </div>
+
+            <div class="info-tile">
+              <span class="info-tile__label">Способы оплаты</span>
+              <ul class="payment-pills">
+                <li>Оплата картой</li>
+                <li>Наличный расчёт</li>
+                <li>Оплата через банк</li>
+                <li>Оплата по QR-коду</li>
+              </ul>
+            </div>
+
+            <div class="info-tile">
+              <span class="info-tile__label">Мессенджеры и соцсети</span>
+              <div class="social-grid">
+                <a class="social-link" href="https://t.me/vetka_flowers_krasnodar" target="_blank" rel="noopener noreferrer">
+                  <span>Telegram</span>
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="social-link" href="https://wa.me/79180400505" target="_blank" rel="noopener noreferrer">
+                  <span>WhatsApp</span>
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="social-link" href="https://vk.ru/vetkastav224" target="_blank" rel="noopener noreferrer">
+                  <span>ВКонтакте</span>
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+                <a class="social-link" href="https://max.ru/join/uDUr1Nm3WfFmSe_b5DE2nz571tTbwsqjbY9Hz1XBEiQ" target="_blank" rel="noopener noreferrer">
+                  <span>MAX</span>
+                  <svg class="icon icon--xs" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <span class="brand__name">Ветка</span>
+        <span class="site-footer__meta">Цветочный магазин · Краснодар</span>
+      </div>
+      <p class="site-footer__disclaimer">
+        Демо-концепт, не официальный сайт. Удалим по первой просьбе.
+        Данные взяты из <a href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">2ГИС</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Плавающая кнопка листа заказа на мобильных -->
+  <button class="mobile-order-fab" type="button" id="mobileOrderFab" hidden>
+    <span>Лист заказа</span>
+    <span class="mobile-order-fab__meta tabular" id="mobileOrderMeta">0 · 0 ₽</span>
+  </button>
+
+  <!-- Toast уведомления -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

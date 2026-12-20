@@ -1,0 +1,505 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Xl меняем на Xs — Студия массажа в Калининграде</title>
+  <meta name="description" content="Демо-страница студии массажа «Xl меняем на Xs» в Калининграде: 12 программ СПА и массажа, актуальные цены, онлайн-запись, контакты и отзывы из 2ГИС.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Индикатор прогресса скролла -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgress"></div>
+  </div>
+
+  <!-- Видимая демо-плашка -->
+  <div class="demo-banner" role="note" aria-label="Уведомление о демо-концепте">
+    <div class="container demo-banner__inner">
+      <span class="demo-banner__text">Демо-концепт, не официальный сайт. Удалим по первой просьбе.</span>
+      <a class="demo-banner__link" href="https://2gis.ru/kaliningrad/firm/70000001077532411" target="_blank" rel="noopener noreferrer">
+        <span>Карточка на 2ГИС</span>
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="site-header" id="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Xl меняем на Xs — наверх">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none">
+            <circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="1.15" stroke-opacity="0.35"/>
+            <path d="M18 7.5C21.6 12.1 23.4 15.8 23.4 19.6C23.4 23.1 21 25.8 18 25.8C15 25.8 12.6 23.1 12.6 19.6C12.6 15.8 14.4 12.1 18 7.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+            <path d="M18 14V25.5" stroke="currentColor" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.55"/>
+          </svg>
+        </span>
+        <span class="brand__copy">
+          <span class="brand__name">Xl меняем на Xs</span>
+          <span class="brand__sub">Студия массажа · Калининград</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Навигация по странице">
+        <a class="site-nav__link" href="#programs">Программы</a>
+        <a class="site-nav__link" href="#atmosphere">Преимущества</a>
+        <a class="site-nav__link" href="#reviews">Отзывы</a>
+        <a class="site-nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <a class="header-phone tabular" href="tel:+79114711951">+7 911 471-19-51</a>
+        <button class="sheet-trigger" type="button" id="openSheetHeader" aria-label="Открыть лист записи">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <rect x="3.5" y="4.5" width="13" height="12" rx="2.5" stroke="currentColor" stroke-width="1.4"/>
+            <path d="M6.8 3V6M13.2 3V6M3.5 8.5H16.5" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span>Лист записи</span>
+          <span class="sheet-trigger__badge tabular" id="headerCount" hidden>0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__mesh" aria-hidden="true"></div>
+      <div class="hero__glow" id="heroGlow" aria-hidden="true"></div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Студия массажа · Калининград</span>
+          </div>
+
+          <h1 id="hero-title" class="hero__title">
+            Xl меняем на Xs
+            <span class="hero__title-accent">СПА-ритуалы, массаж и спокойная перезагрузка</span>
+          </h1>
+
+          <p class="hero__lead">
+            12 программ в студии на Клинической улице: от оздоровительных массажей и коррекции фигуры до комплексных СПА-ритуалов для тела и волос. Приём по предварительной записи.
+          </p>
+
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="http://dikidi.ru/303507" target="_blank" rel="noopener noreferrer">
+              <span>Записаться онлайн</span>
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M4.5 9H13.5M13.5 9L9.5 5M13.5 9L9.5 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a class="btn btn--soft" href="#programs">Смотреть программы</a>
+            <a class="btn btn--ghost tabular" href="tel:+79114711951">
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M4.2 3.5H6.8L8.1 6.7L6.4 7.8C7.2 9.5 8.5 10.8 10.2 11.6L11.3 9.9L14.5 11.2V13.8C14.5 14.5 13.9 15 13.2 15C7.6 14.7 3.3 10.4 3 4.8C3 4.1 3.5 3.5 4.2 3.5Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+              </svg>
+              <span>+7 911 471-19-51</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Визитка студии (только реальные факты) -->
+        <aside class="hero-card reveal" style="--delay: 120ms" aria-label="Сведения о студии">
+          <div class="hero-card__top">
+            <div class="hero-card__rating">
+              <span class="hero-card__score tabular">4.7</span>
+              <div class="hero-card__rating-meta">
+                <div class="stars" aria-label="Оценка 4.7 из 5">
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5l1.95 3.95 4.36.63-3.15 3.07.74 4.34L8 11.44l-3.9 2.05.74-4.34L1.69 6.08l4.36-.63L8 1.5z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5l1.95 3.95 4.36.63-3.15 3.07.74 4.34L8 11.44l-3.9 2.05.74-4.34L1.69 6.08l4.36-.63L8 1.5z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5l1.95 3.95 4.36.63-3.15 3.07.74 4.34L8 11.44l-3.9 2.05.74-4.34L1.69 6.08l4.36-.63L8 1.5z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5l1.95 3.95 4.36.63-3.15 3.07.74 4.34L8 11.44l-3.9 2.05.74-4.34L1.69 6.08l4.36-.63L8 1.5z"/></svg>
+                  <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" opacity="0.45"><path d="M8 1.5l1.95 3.95 4.36.63-3.15 3.07.74 4.34L8 11.44l-3.9 2.05.74-4.34L1.69 6.08l4.36-.63L8 1.5z"/></svg>
+                </div>
+                <span class="hero-card__source tabular">65 отзывов на 2ГИС</span>
+              </div>
+            </div>
+            <a class="hero-card__ext" href="https://2gis.ru/kaliningrad/firm/70000001077532411" target="_blank" rel="noopener noreferrer" aria-label="Открыть карточку на 2ГИС">
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M5 13L13 5M13 5H7M13 5V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+
+          <dl class="hero-card__facts">
+            <div class="fact-row">
+              <dt>Адрес</dt>
+              <dd>Клиническая улица, 19а, 1 этаж</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Режим работы</dt>
+              <dd>Пн — Сб 08:00–21:30<br>Вс 10:00–20:00<span class="fact-note">по предварительной записи</span></dd>
+            </div>
+            <div class="fact-row">
+              <dt>Оплата</dt>
+              <dd>Оплата картой, наличный расчёт, перевод с карты</dd>
+            </div>
+          </dl>
+
+          <div class="hero-card__links">
+            <a class="chip-link" href="https://t.me/+79114711951" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M15.4 3.4L2.6 8.5C1.9 8.8 1.9 9.7 2.6 9.9L5.9 11L13.3 5.8L7.6 11.7L7.4 14.9C7.4 15.3 7.9 15.5 8.2 15.2L10.3 13.2L13.6 15.6C14.1 15.9 14.8 15.6 14.9 15L16.4 4.4C16.5 3.7 15.9 3.2 15.4 3.4Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+              </svg>
+              <span>Telegram</span>
+            </a>
+            <a class="chip-link" href="https://wa.me/79114711951" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <path d="M9 2.5C5.4 2.5 2.5 5.3 2.5 8.8C2.5 10.1 2.9 11.3 3.6 12.3L2.8 15.2L5.8 14.4C6.8 14.9 7.9 15.2 9 15.2C12.6 15.2 15.5 12.4 15.5 8.8C15.5 5.3 12.6 2.5 9 2.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+                <path d="M6.8 6.8C7.1 7.9 8.2 9.4 9.7 10.2C10.1 10.4 10.5 10.2 10.8 9.8L11.3 9.2L12.3 10.2C11.9 11 11.1 11.4 10.2 11.3C8.2 11 6.4 9.1 6.1 7.2C6 6.7 6.3 6.3 6.8 6.1V6.8Z" fill="currentColor" opacity="0.25"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+            <button class="chip-link" type="button" data-copy="Клиническая улица, 19а, 1 этаж" data-copy-label="Адрес скопирован">
+              <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                <rect x="6" y="6" width="8.5" height="9" rx="2" stroke="currentColor" stroke-width="1.35"/>
+                <path d="M11.5 6V4.5C11.5 3.7 10.8 3 10 3H5C4.2 3 3.5 3.7 3.5 4.5V10.5C3.5 11.3 4.2 12 5 12H6" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+              </svg>
+              <span>Адрес</span>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Спокойная бегущая строка (реальные услуги и факты) -->
+    <div class="marquee" aria-label="Ключевые направления студии">
+      <div class="marquee__track">
+        <span>СПА-программы</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Общие массажи и оздоровительные</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Коррекция фигуры</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Ritual hair touch</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Тайна горячих камней</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Chill Out · Полный релакс</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span class="tabular">Рейтинг 4.7 на 2ГИС</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>СПА-программы</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Общие массажи и оздоровительные</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Коррекция фигуры</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Ritual hair touch</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Тайна горячих камней</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span>Chill Out · Полный релакс</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+        <span class="tabular">Рейтинг 4.7 на 2ГИС</span>
+        <i class="marquee__dot" aria-hidden="true"></i>
+      </div>
+    </div>
+
+    <!-- Программы и цены -->
+    <section class="section" id="programs" aria-labelledby="programs-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__copy">
+            <span class="kicker">Меню процедур</span>
+            <h2 id="programs-title" class="section-title">Программы и цены</h2>
+            <p class="section-lead">12 позиций из карточки студии в 2ГИС. Отметьте понравившиеся, чтобы собрать свой лист записи и отправить администратору или перейти в Dikidi.</p>
+          </div>
+          <div class="controls">
+            <div class="filter-pills" role="tablist" aria-label="Фильтр программ">
+              <button class="filter-pill is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+                Все <span class="filter-pill__count tabular">12</span>
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="spa">
+                СПА <span class="filter-pill__count tabular">5</span>
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="hair">
+                Тело и волосы <span class="filter-pill__count tabular">3</span>
+              </button>
+              <button class="filter-pill" type="button" role="tab" aria-selected="false" data-filter="massage">
+                Массаж и комплексы <span class="filter-pill__count tabular">4</span>
+              </button>
+            </div>
+            <button class="sort-btn" type="button" id="sortPriceBtn" aria-pressed="false">
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3 4.5H10.5M3 8H8.5M3 11.5H6.5M12.5 4V12M12.5 12L10.5 10M12.5 12L14.5 10" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span id="sortPriceLabel">По порядку</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Выделенное предложение из прайса -->
+        <div class="spotlight reveal">
+          <div class="spotlight__copy">
+            <span class="spotlight__tag">Из прайса · Первое посещение</span>
+            <h3 class="spotlight__title">Общий массаж (первое посещение по акции «Знакомство с мастером»)</h3>
+          </div>
+          <div class="spotlight__action">
+            <span class="spotlight__price tabular">2 500 ₽</span>
+            <button class="btn btn--primary btn--sm" type="button" data-toggle-service="Общий массаж (первое посещение по акции «Знакомство с мастером»)">
+              <span>В лист записи</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Сетка услуг (рендерится из точных данных в app.js) -->
+        <div class="programs-grid" id="programsGrid" aria-live="polite"></div>
+
+        <p class="price-note reveal">
+          Актуальные цены и свободные окна уточняйте при записи через <a href="http://dikidi.ru/303507" target="_blank" rel="noopener noreferrer">Dikidi</a> или по телефону <a class="tabular" href="tel:+79114711951">+7 911 471-19-51</a>.
+        </p>
+      </div>
+    </section>
+
+    <!-- Преимущества (строго из praise) -->
+    <section class="section section--sage" id="atmosphere" aria-labelledby="atmosphere-title">
+      <div class="container">
+        <div class="section-head section-head--compact reveal">
+          <div class="section-head__copy">
+            <span class="kicker">О студии</span>
+            <h2 id="atmosphere-title" class="section-title">За что ценят гости</h2>
+          </div>
+          <p class="section-side-note">Обобщение впечатлений из карточки студии в 2ГИС.</p>
+        </div>
+
+        <div class="praise-grid">
+          <article class="praise-card reveal" style="--delay: 0ms">
+            <div class="praise-card__head">
+              <span class="praise-card__num tabular">01</span>
+              <span class="praise-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <path d="M12 4C15.5 8 17 11.2 17 14.2C17 17.1 14.8 19.5 12 19.5C9.2 19.5 7 17.1 7 14.2C7 11.2 8.5 8 12 4Z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="praise-card__title">Чистая и уютная атмосфера в студии</h3>
+            <p class="praise-card__text">Спокойный стильный интерьер и аккуратное пространство для отдыха от городского ритма.</p>
+          </article>
+
+          <article class="praise-card reveal" style="--delay: 90ms">
+            <div class="praise-card__head">
+              <span class="praise-card__num tabular">02</span>
+              <span class="praise-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="8.5" r="3.5" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M5.5 19.2C6.4 16 9 14.3 12 14.3C15 14.3 17.6 16 18.5 19.2" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="praise-card__title">Вежливый персонал и профессиональные мастера</h3>
+            <p class="praise-card__text">Доброжелательные администраторы и специалисты, внимательные к пожеланиям каждого гостя.</p>
+          </article>
+
+          <article class="praise-card reveal" style="--delay: 180ms">
+            <div class="praise-card__head">
+              <span class="praise-card__num tabular">03</span>
+              <span class="praise-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="6" width="16" height="12" rx="3" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M4 10.5H20" stroke="currentColor" stroke-width="1.4"/>
+                </svg>
+              </span>
+            </div>
+            <h3 class="praise-card__title">Адекватные цены и комплексные СПА-программы</h3>
+            <p class="praise-card__text">Прозрачный выбор процедур: от отдельных массажей до программ полного релакса для тела и волос.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы (только пересказ без имён авторов, со ссылкой на 2ГИС) -->
+    <section class="section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-head__copy">
+            <span class="kicker">Обратная связь</span>
+            <h2 id="reviews-title" class="section-title">Отзывы гостей</h2>
+            <p class="section-lead">Краткий пересказ мнений из открытой карточки студии без имён авторов.</p>
+          </div>
+          <a class="rating-badge" href="https://2gis.ru/kaliningrad/firm/70000001077532411" target="_blank" rel="noopener noreferrer">
+            <span class="rating-badge__score tabular">4.7</span>
+            <span class="rating-badge__info">
+              <strong class="tabular">65 отзывов</strong>
+              <span>Читать на 2ГИС</span>
+            </span>
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal" style="--delay: 0ms">
+            <div class="review-card__topic">Работа мастеров</div>
+            <p class="review-card__text">Посетители отмечают высокое качество процедур у разных специалистов студии и охотно рекомендуют её знакомым.</p>
+            <div class="review-card__foot">По материалам 2ГИС</div>
+          </article>
+
+          <article class="review-card reveal" style="--delay: 90ms">
+            <div class="review-card__topic">Атмосфера и курс СПА</div>
+            <p class="review-card__text">Хвалят чистоту, стильный интерьер, доброжелательных администраторов, вкусный чай и эффект полной перезагрузки после курса.</p>
+            <div class="review-card__foot">По материалам 2ГИС</div>
+          </article>
+
+          <article class="review-card reveal" style="--delay: 180ms">
+            <div class="review-card__topic">Цены и подход</div>
+            <p class="review-card__text">Отмечают незавышенные цены, вежливый сервис и внимательный учёт пожеланий по коррекции фигуры с полезными рекомендациями.</p>
+            <div class="review-card__foot">По материалам 2ГИС</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты (чистая карточка адреса и часов без SVG-схем маршрута) -->
+    <section class="section section--contacts" id="contacts" aria-labelledby="contacts-title">
+      <div class="container">
+        <div class="section-head section-head--compact reveal">
+          <div class="section-head__copy">
+            <span class="kicker">Визит и связь</span>
+            <h2 id="contacts-title" class="section-title">Контакты и запись</h2>
+          </div>
+          <p class="section-side-note">Приём ведётся по предварительной записи.</p>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="address-card reveal">
+            <span class="address-card__label">Адрес студии</span>
+            <h3 class="address-card__title">Клиническая улица, 19а, 1 этаж</h3>
+            <p class="address-card__city">Калининград</p>
+
+            <div class="address-card__details">
+              <div class="detail-block">
+                <span class="detail-block__label">Режим работы</span>
+                <p class="detail-block__value tabular">Пн — Сб 08:00–21:30<br>Вс 10:00–20:00</p>
+                <span class="detail-block__hint">по предварительной записи</span>
+              </div>
+              <div class="detail-block">
+                <span class="detail-block__label">Способы оплаты</span>
+                <p class="detail-block__value">Оплата картой, Наличный расчёт, Перевод с карты</p>
+              </div>
+            </div>
+
+            <div class="address-card__actions">
+              <a class="btn btn--amber" href="https://2gis.ru/kaliningrad/firm/70000001077532411" target="_blank" rel="noopener noreferrer">
+                <span>Открыть в 2ГИС / Построить маршрут</span>
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M5 13L13 5M13 5H7M13 5V11" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <button class="btn btn--outline-light" type="button" data-copy="Калининград, Клиническая улица, 19а, 1 этаж" data-copy-label="Адрес скопирован">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <rect x="6" y="6" width="8.5" height="9" rx="2" stroke="currentColor" stroke-width="1.4"/>
+                  <path d="M11.5 6V4.5C11.5 3.7 10.8 3 10 3H5C4.2 3 3.5 3.7 3.5 4.5V10.5C3.5 11.3 4.2 12 5 12H6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+                </svg>
+                <span>Скопировать адрес</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="connect-card reveal" style="--delay: 100ms">
+            <span class="connect-card__label">Связаться напрямую</span>
+            <a class="connect-card__phone tabular" href="tel:+79114711951">+7 911 471-19-51</a>
+            <p class="connect-card__hint">Выберите удобный способ записи или уточнения деталей процедуры.</p>
+
+            <div class="connect-actions">
+              <a class="btn btn--primary btn--full" href="http://dikidi.ru/303507" target="_blank" rel="noopener noreferrer">
+                <span>Записаться онлайн (Dikidi)</span>
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <path d="M4.5 9H13.5M13.5 9L9.5 5M13.5 9L9.5 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+              <div class="connect-actions__row">
+                <a class="btn btn--soft btn--full" href="https://t.me/+79114711951" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M15.4 3.4L2.6 8.5C1.9 8.8 1.9 9.7 2.6 9.9L5.9 11L13.3 5.8L7.6 11.7L7.4 14.9C7.4 15.3 7.9 15.5 8.2 15.2L10.3 13.2L13.6 15.6C14.1 15.9 14.8 15.6 14.9 15L16.4 4.4C16.5 3.7 15.9 3.2 15.4 3.4Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+                  </svg>
+                  <span>Telegram</span>
+                </a>
+                <a class="btn btn--soft btn--full" href="https://wa.me/79114711951" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M9 2.5C5.4 2.5 2.5 5.3 2.5 8.8C2.5 10.1 2.9 11.3 3.6 12.3L2.8 15.2L5.8 14.4C6.8 14.9 7.9 15.2 9 15.2C12.6 15.2 15.5 12.4 15.5 8.8C15.5 5.3 12.6 2.5 9 2.5Z" stroke="currentColor" stroke-width="1.35" stroke-linejoin="round"/>
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+              <button class="btn btn--ghost btn--full" type="button" data-copy="+7 911 471-19-51" data-copy-label="Телефон скопирован">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                  <rect x="6" y="6" width="8.5" height="9" rx="2" stroke="currentColor" stroke-width="1.35"/>
+                  <path d="M11.5 6V4.5C11.5 3.7 10.8 3 10 3H5C4.2 3 3.5 3.7 3.5 4.5V10.5C3.5 11.3 4.2 12 5 12H6" stroke="currentColor" stroke-width="1.35" stroke-linecap="round"/>
+                </svg>
+                <span>Скопировать телефон</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <strong>Xl меняем на Xs</strong>
+        <span>Студия массажа · Калининград, Клиническая улица, 19а, 1 этаж</span>
+      </div>
+      <div class="site-footer__links">
+        <a class="tabular" href="tel:+79114711951">+7 911 471-19-51</a>
+        <a href="https://2gis.ru/kaliningrad/firm/70000001077532411" target="_blank" rel="noopener noreferrer">2ГИС</a>
+        <a href="http://dikidi.ru/303507" target="_blank" rel="noopener noreferrer">Dikidi</a>
+      </div>
+      <p class="site-footer__disclaimer">Демо-концепт, не официальный сайт. Удалим по первой просьбе. Источник данных: карточка организации в 2ГИС.</p>
+    </div>
+  </footer>
+
+  <!-- Выдвижной лист записи -->
+  <div class="drawer-backdrop" id="sheetBackdrop" hidden></div>
+  <aside class="drawer" id="sheetDrawer" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+    <div class="drawer__head">
+      <div>
+        <span class="kicker">Подбор процедур</span>
+        <h2 class="drawer__title" id="sheetTitle">Лист записи</h2>
+      </div>
+      <button class="icon-close" type="button" id="closeSheetBtn" aria-label="Закрыть лист записи">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 5L15 15M15 5L5 15" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="drawer__body" id="sheetItems"></div>
+
+    <div class="drawer__foot" id="sheetFooter">
+      <button class="btn btn--primary btn--full" type="button" id="copySheetBtn">Скопировать список для записи</button>
+      <div class="connect-actions__row">
+        <a class="btn btn--soft btn--full" href="https://t.me/+79114711951" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a class="btn btn--soft btn--full" href="https://wa.me/79114711951" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+      </div>
+      <button class="drawer__clear" type="button" id="clearSheetBtn">Очистить список</button>
+    </div>
+  </aside>
+
+  <!-- Плавающая кнопка листа записи (когда что-то выбрано) -->
+  <button class="floating-sheet" type="button" id="floatingSheetBtn" hidden aria-label="Открыть выбранные программы">
+    <span>Выбрано: <strong class="tabular" id="floatingCount">0</strong></span>
+    <svg viewBox="0 0 18 18" fill="none" aria-hidden="true">
+      <path d="M4.5 9H13.5M13.5 9L9.5 5M13.5 9L9.5 13" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </button>
+
+  <!-- Toast-уведомление -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

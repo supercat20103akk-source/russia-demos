@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#181414">
+  <title>Хинкали Lab — бистро грузинской кухни в Екатеринбурге</title>
+  <meta name="description" content="Демо-страница бистро грузинской кухни «Хинкали Lab» на улице Малышева, 44 в Екатеринбурге. Бизнес-ланч 170 ₽, ежедневно 11:00–23:00.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Golos+Text:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="demo-bar" role="note">
+    <div class="container demo-bar__inner">
+      <p class="demo-bar__text">Демо-концепт, не официальный сайт. Удалим по первой просьбе.</p>
+      <a class="demo-bar__link" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+        <span>Карточка в 2ГИС</span>
+        <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Хинкали Lab — наверх">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 4C14.2 7.6 8 11.4 8 18.2C8 22.8 11.6 26.2 16 26.2C20.4 26.2 24 22.8 24 18.2C24 11.4 17.8 7.6 16 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            <path d="M16 6.2V11.2M12.5 8.2L14 12M19.5 8.2L18 12" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+            <circle cx="16" cy="19.5" r="2.2" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Хинкали Lab</span>
+          <span class="brand__sub">Екатеринбург</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="siteNav" aria-label="Основная навигация">
+        <a class="nav__link" href="#about">Атмосфера</a>
+        <a class="nav__link" href="#lunch">Бизнес-ланч</a>
+        <a class="nav__link" href="#reviews">Отзывы</a>
+        <a class="nav__link" href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-phone" href="tel:+79193617270">
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3.8 4.4A1.6 1.6 0 0 1 5.4 3h2.1a1.5 1.5 0 0 1 1.48 1.25l.36 2.1a1.5 1.5 0 0 1-.43 1.32l-1.15 1.15a11.3 11.3 0 0 0 3.42 3.42l1.15-1.15a1.5 1.5 0 0 1 1.32-.43l2.1.36A1.5 1.5 0 0 1 17 12.5v2.1a1.6 1.6 0 0 1-1.4 1.6c-.45.05-.9.08-1.36.08C8.04 16.28 3.72 11.96 3.72 5.76c0-.46.03-.91.08-1.36Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+          <span>+7 919 361-72-70</span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="siteNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" id="hero">
+      <div class="hero__ambient" aria-hidden="true">
+        <div class="hero__blob hero__blob--wine"></div>
+        <div class="hero__blob hero__blob--dough"></div>
+        <div class="hero__gleam" id="heroGleam"></div>
+        <div class="hero__grain"></div>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Бистро / кафе грузинской кухни · Екатеринбург</span>
+          </div>
+
+          <h1 class="hero__title">
+            Хинкали Lab
+            <span class="hero__italic">Тёплый стол в центре города</span>
+          </h1>
+
+          <p class="hero__lead">
+            Уютное грузинское бистро на улице Малышева, 44 — в 300 метрах от Площади 1905 года. Гости возвращаются сюда за сочными хинкали, хачапури по-аджарски и душевной атмосферой.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn btn--wine" href="tel:+79193617270">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3.8 4.4A1.6 1.6 0 0 1 5.4 3h2.1a1.5 1.5 0 0 1 1.48 1.25l.36 2.1a1.5 1.5 0 0 1-.43 1.32l-1.15 1.15a11.3 11.3 0 0 0 3.42 3.42l1.15-1.15a1.5 1.5 0 0 1 1.32-.43l2.1.36A1.5 1.5 0 0 1 17 12.5v2.1a1.6 1.6 0 0 1-1.4 1.6c-.45.05-.9.08-1.36.08C8.04 16.28 3.72 11.96 3.72 5.76c0-.46.03-.91.08-1.36Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              <span>Позвонить: +7 919 361-72-70</span>
+            </a>
+            <a class="btn btn--ghost-light" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+              <span>Открыть в 2ГИС</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-card reveal" style="--delay: 120ms;" aria-label="Сводка о бистро">
+          <div class="hero-card__top">
+            <span class="hero-card__kicker">По данным 2ГИС</span>
+            <div class="rating-pill">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 1.5l1.95 4.02 4.43.62-3.22 3.12.78 4.41L8 11.58l-3.94 2.09.78-4.41-3.22-3.12 4.43-.62L8 1.5z"/></svg>
+              <span class="rating-pill__value">4.7</span>
+              <span class="rating-pill__count">187 отзывов</span>
+            </div>
+          </div>
+
+          <div class="hero-card__rows">
+            <div class="hero-card__row">
+              <span class="hero-card__label">Режим работы</span>
+              <span class="hero-card__value">Ежедневно 11:00–23:00</span>
+            </div>
+            <div class="hero-card__row">
+              <span class="hero-card__label">Ориентир</span>
+              <span class="hero-card__value">Площадь 1905 года (300 м)</span>
+            </div>
+            <div class="hero-card__row">
+              <span class="hero-card__label">Адрес</span>
+              <span class="hero-card__value">ул. Малышева, 44, 1 этаж</span>
+            </div>
+          </div>
+
+          <div class="hero-card__offer">
+            <div>
+              <span class="hero-card__offer-label">Позиция из карточки 2ГИС</span>
+              <strong class="hero-card__offer-name">Бизнес-ланч</strong>
+            </div>
+            <span class="hero-card__offer-price">170 ₽</span>
+          </div>
+
+          <div class="hero-card__links">
+            <a class="hero-card__social" href="https://vk.ru/club243929124" target="_blank" rel="noopener noreferrer">
+              <span>Группа ВКонтакте</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <div class="marquee__group">
+          <span>Хинкали Lab</span>
+          <span class="marquee__sep"></span>
+          <span>Бизнес-ланч — 170 ₽</span>
+          <span class="marquee__sep"></span>
+          <span>Ежедневно 11:00–23:00</span>
+          <span class="marquee__sep"></span>
+          <span>Площадь 1905 года (300 м)</span>
+          <span class="marquee__sep"></span>
+          <span>Рейтинг 4.7 · 187 отзывов в 2ГИС</span>
+          <span class="marquee__sep"></span>
+          <span>Оплата картой, наличными и по QR-коду</span>
+          <span class="marquee__sep"></span>
+        </div>
+        <div class="marquee__group">
+          <span>Хинкали Lab</span>
+          <span class="marquee__sep"></span>
+          <span>Бизнес-ланч — 170 ₽</span>
+          <span class="marquee__sep"></span>
+          <span>Ежедневно 11:00–23:00</span>
+          <span class="marquee__sep"></span>
+          <span>Площадь 1905 года (300 м)</span>
+          <span class="marquee__sep"></span>
+          <span>Рейтинг 4.7 · 187 отзывов в 2ГИС</span>
+          <span class="marquee__sep"></span>
+          <span>Оплата картой, наличными и по QR-коду</span>
+          <span class="marquee__sep"></span>
+        </div>
+      </div>
+    </div>
+
+    <section class="section section--parchment" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-eyebrow">О бистро</div>
+          <h2 class="section-title">За что гости выбирают Хинкали Lab</h2>
+          <p class="section-subtitle">
+            Только впечатления из реальных отзывов посетителей в 2ГИС — без выдуманных обещаний и шаблонных описаний.
+          </p>
+        </div>
+
+        <div class="praise-grid">
+          <article class="praise-card reveal" style="--delay: 0ms;">
+            <span class="praise-card__num">01</span>
+            <div class="praise-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 4C10.5 7 5.5 9.8 5.5 14.8C5.5 18.2 8.4 20.8 12 20.8C15.6 20.8 18.5 18.2 18.5 14.8C18.5 9.8 13.5 7 12 4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 6.2V9.8M9.3 7.8L10.5 10.6M14.7 7.8L13.5 10.6" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+            </div>
+            <h3 class="praise-card__title">Сочные хинкали и хачапури по-аджарски</h3>
+            <p class="praise-card__text">В отзывах особенно отмечают вкус хинкали, хачапури по-аджарски и салат «Гори» со свежими овощами и жареной печенью.</p>
+          </article>
+
+          <article class="praise-card reveal" style="--delay: 100ms;">
+            <span class="praise-card__num">02</span>
+            <div class="praise-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M4 11.5L12 5L20 11.5V19A1 1 0 0 1 19 20H5A1 1 0 0 1 4 19V11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9.5 20V14.5H14.5V20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="praise-card__title">Приятная, душевная атмосфера в центре города</h3>
+            <p class="praise-card__text">Удобный адрес на улице Малышева, 44 рядом с Площадью 1905 года и спокойная тёплая обстановка, в которую хочется возвращаться.</p>
+          </article>
+
+          <article class="praise-card reveal" style="--delay: 200ms;">
+            <span class="praise-card__num">03</span>
+            <div class="praise-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M12 20.5s-7-4.5-7-10.2A4.3 4.3 0 0 1 9.3 6c1.2 0 2.1.5 2.7 1.3.6-.8 1.5-1.3 2.7-1.3A4.3 4.3 0 0 1 19 10.3c0 5.7-7 10.2-7 10.2Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </div>
+            <h3 class="praise-card__title">Вежливый и внимательный персонал</h3>
+            <p class="praise-card__text">Посетители благодарят команду за приветливость, улыбки и заботливое обслуживание во время каждого визита.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark lunch-section" id="lunch">
+      <div class="container lunch-grid">
+        <div class="lunch-copy reveal">
+          <div class="eyebrow eyebrow--light">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            <span>Подтверждённая позиция из 2ГИС</span>
+          </div>
+          <h2 class="lunch-copy__title">Бизнес-ланч в самом центре Екатеринбурга</h2>
+          <p class="lunch-copy__text">
+            В открытой карточке заведения указан бизнес-ланч по цене 170 ₽. Актуальное меню и состав блюд на сегодня уточняйте по телефону или в группе ВКонтакте.
+          </p>
+          <div class="lunch-copy__actions">
+            <a class="btn btn--wine" href="tel:+79193617270">
+              <span>Уточнить по телефону</span>
+            </a>
+            <a class="btn btn--ghost-light" href="https://vk.ru/club243929124" target="_blank" rel="noopener noreferrer">
+              <span>Группа ВКонтакте</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="menu-slip reveal" style="--delay: 120ms;">
+          <div class="menu-slip__header">
+            <span class="menu-slip__tag">Карточка меню</span>
+            <span class="menu-slip__city">Малышева, 44</span>
+          </div>
+          <div class="menu-slip__item">
+            <div class="menu-slip__info">
+              <h3 class="menu-slip__name">Бизнес-ланч</h3>
+              <p class="menu-slip__note">Актуальный состав уточняйте по телефону</p>
+            </div>
+            <div class="menu-slip__price">170 ₽</div>
+          </div>
+          <div class="menu-slip__divider"></div>
+          <div class="menu-slip__meta">
+            <div class="menu-slip__meta-row">
+              <span>Остальные блюда</span>
+              <span>Уточняйте по телефону</span>
+            </div>
+            <div class="menu-slip__meta-row">
+              <span>Оплата</span>
+              <span>Карта, наличные, QR-код</span>
+            </div>
+            <div class="menu-slip__meta-row">
+              <span>Часы работы</span>
+              <span>Ежедневно 11:00–23:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--parchment" id="reviews">
+      <div class="container">
+        <div class="reviews-head reveal">
+          <div>
+            <div class="section-eyebrow">Впечатления гостей</div>
+            <h2 class="section-title">Отзывы посетителей</h2>
+          </div>
+          <a class="rating-card" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+            <div class="rating-card__score">4.7</div>
+            <div class="rating-card__meta">
+              <div class="rating-card__stars" aria-hidden="true">
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.5l1.95 4.02 4.43.62-3.22 3.12.78 4.41L8 11.58l-3.94 2.09.78-4.41-3.22-3.12 4.43-.62L8 1.5z"/></svg>
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.5l1.95 4.02 4.43.62-3.22 3.12.78 4.41L8 11.58l-3.94 2.09.78-4.41-3.22-3.12 4.43-.62L8 1.5z"/></svg>
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.5l1.95 4.02 4.43.62-3.22 3.12.78 4.41L8 11.58l-3.94 2.09.78-4.41-3.22-3.12 4.43-.62L8 1.5z"/></svg>
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.5l1.95 4.02 4.43.62-3.22 3.12.78 4.41L8 11.58l-3.94 2.09.78-4.41-3.22-3.12 4.43-.62L8 1.5z"/></svg>
+                <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.5l1.95 4.02 4.43.62-3.22 3.12.78 4.41L8 11.58l-3.94 2.09.78-4.41-3.22-3.12 4.43-.62L8 1.5z"/></svg>
+              </div>
+              <span class="rating-card__label">187 отзывов в 2ГИС</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="filter-tabs reveal" role="tablist" aria-label="Фильтр отзывов по теме">
+          <button class="filter-tab is-active" type="button" role="tab" aria-selected="true" data-filter="all">Все отзывы</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="kitchen">Кухня и обслуживание</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="khachapuri">Хачапури по-аджарски</button>
+          <button class="filter-tab" type="button" role="tab" aria-selected="false" data-filter="atmosphere">Атмосфера и команда</button>
+        </div>
+
+        <div class="reviews-grid" id="reviewsGrid">
+          <article class="review-card reveal" data-topic="kitchen" style="--delay: 0ms;">
+            <div class="review-card__top">
+              <span class="review-card__topic">Кухня и обслуживание</span>
+              <svg class="review-card__quote" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 11.5c1.9 0 3.5 1.6 3.5 3.5S9.4 18.5 7.5 18.5 4 16.9 4 15v-1c0-4.1 2.7-7.4 6.5-8.5l.8 2c-2.3.8-3.8 2.3-4.1 4h.3Zm10 0c1.9 0 3.5 1.6 3.5 3.5s-1.6 3.5-3.5 3.5S14 16.9 14 15v-1c0-4.1 2.7-7.4 6.5-8.5l.8 2c-2.3.8-3.8 2.3-4.1 4h.3Z"/></svg>
+            </div>
+            <p class="review-card__text">
+              Гость отметил приятную атмосферу, вежливых и приветливых официантов, очень вкусные хинкали и салат «Гори» со свежими овощами и жареной печенью.
+            </p>
+            <a class="review-card__source" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+              <span>Пересказ отзыва · 2ГИС</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="review-card reveal" data-topic="khachapuri" style="--delay: 100ms;">
+            <div class="review-card__top">
+              <span class="review-card__topic">Хачапури по-аджарски</span>
+              <svg class="review-card__quote" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 11.5c1.9 0 3.5 1.6 3.5 3.5S9.4 18.5 7.5 18.5 4 16.9 4 15v-1c0-4.1 2.7-7.4 6.5-8.5l.8 2c-2.3.8-3.8 2.3-4.1 4h.3Zm10 0c1.9 0 3.5 1.6 3.5 3.5s-1.6 3.5-3.5 3.5S14 16.9 14 15v-1c0-4.1 2.7-7.4 6.5-8.5l.8 2c-2.3.8-3.8 2.3-4.1 4h.3Z"/></svg>
+            </div>
+            <p class="review-card__text">
+              Посетитель порекомендовал заведение за вкуснейшее хачапури по-аджарски.
+            </p>
+            <a class="review-card__source" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+              <span>Пересказ отзыва · 2ГИС</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+
+          <article class="review-card reveal" data-topic="atmosphere" style="--delay: 200ms;">
+            <div class="review-card__top">
+              <span class="review-card__topic">Атмосфера и команда</span>
+              <svg class="review-card__quote" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.5 11.5c1.9 0 3.5 1.6 3.5 3.5S9.4 18.5 7.5 18.5 4 16.9 4 15v-1c0-4.1 2.7-7.4 6.5-8.5l.8 2c-2.3.8-3.8 2.3-4.1 4h.3Zm10 0c1.9 0 3.5 1.6 3.5 3.5s-1.6 3.5-3.5 3.5S14 16.9 14 15v-1c0-4.1 2.7-7.4 6.5-8.5l.8 2c-2.3.8-3.8 2.3-4.1 4h.3Z"/></svg>
+            </div>
+            <p class="review-card__text">
+              Гостья поблагодарила команду за тёплую, душевную обстановку, улыбчивых и заботливых официантов и вкусную еду, ради которой хочется возвращаться.
+            </p>
+            <a class="review-card__source" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+              <span>Пересказ отзыва · 2ГИС</span>
+              <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark contacts-section" id="contacts">
+      <div class="container">
+        <div class="section-head section-head--light reveal">
+          <div class="section-eyebrow section-eyebrow--light">Как нас найти</div>
+          <h2 class="section-title section-title--light">Адрес и контакты</h2>
+        </div>
+
+        <div class="contacts-grid">
+          <div class="address-card reveal">
+            <div class="address-card__badge">
+              <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17.5s6-4.7 6-9.5a6 6 0 1 0-12 0c0 4.8 6 9.5 6 9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="8" r="2.2" stroke="currentColor" stroke-width="1.6"/></svg>
+              <span>Ориентир: Площадь 1905 года (300 м)</span>
+            </div>
+
+            <h3 class="address-card__title">Улица Малышева, 44</h3>
+            <p class="address-card__detail">1 помещение; 1 этаж, Центр м-н, Ленинский район, Екатеринбург, 620014</p>
+
+            <div class="address-card__actions">
+              <a class="btn btn--wine btn--lg" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17.5s6-4.7 6-9.5a6 6 0 1 0-12 0c0 4.8 6 9.5 6 9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="8" r="2" fill="currentColor"/></svg>
+                <span>Открыть в 2ГИС / Построить маршрут</span>
+              </a>
+              <button class="btn btn--outline-dark" type="button" data-copy="Улица Малышева, 44, 1 помещение; 1 этаж, Центр м-н, Ленинский район, 620014" data-copy-label="Адрес скопирован">
+                <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.8" stroke="currentColor" stroke-width="1.5"/><path d="M5 13H4.6A1.6 1.6 0 0 1 3 11.4V4.6A1.6 1.6 0 0 1 4.6 3h6.8A1.6 1.6 0 0 1 13 4.6V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                <span>Скопировать адрес</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="info-stack reveal" style="--delay: 120ms;">
+            <div class="info-tile">
+              <span class="info-tile__label">Телефон</span>
+              <a class="info-tile__phone" href="tel:+79193617270">+7 919 361-72-70</a>
+              <div class="info-tile__row">
+                <button class="text-btn" type="button" data-copy="+7 919 361-72-70" data-copy-label="Телефон скопирован">
+                  <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="7" y="7" width="9" height="9" rx="1.8" stroke="currentColor" stroke-width="1.5"/><path d="M5 13H4.6A1.6 1.6 0 0 1 3 11.4V4.6A1.6 1.6 0 0 1 4.6 3h6.8A1.6 1.6 0 0 1 13 4.6V5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                  <span>Скопировать номер</span>
+                </button>
+                <a class="text-btn text-btn--accent" href="tel:+79193617270">Позвонить</a>
+              </div>
+            </div>
+
+            <div class="info-tile">
+              <span class="info-tile__label">Режим работы</span>
+              <div class="info-tile__value">Ежедневно 11:00–23:00</div>
+            </div>
+
+            <div class="info-tile">
+              <span class="info-tile__label">Способы оплаты</span>
+              <div class="pay-tags">
+                <span class="pay-tag">Оплата картой</span>
+                <span class="pay-tag">Наличный расчёт</span>
+                <span class="pay-tag">Оплата по QR-коду</span>
+              </div>
+            </div>
+
+            <div class="info-tile info-tile--social">
+              <div>
+                <span class="info-tile__label">Сообщество</span>
+                <div class="info-tile__value">Мы во ВКонтакте</div>
+              </div>
+              <a class="btn btn--wine" href="https://vk.ru/club243929124" target="_blank" rel="noopener noreferrer">
+                <span>Перейти в VK</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M5 11L11 5M11 5H6M11 5V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <strong>Хинкали Lab</strong>
+        <span>Бистро / кафе грузинской кухни · Екатеринбург</span>
+      </div>
+      <div class="site-footer__notice">
+        <span>Демо-концепт, не официальный сайт. Удалим по первой просьбе.</span>
+        <a href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">Источник данных: 2ГИС</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-dock" aria-label="Быстрые действия">
+    <a class="mobile-dock__btn mobile-dock__btn--primary" href="tel:+79193617270">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M3.8 4.4A1.6 1.6 0 0 1 5.4 3h2.1a1.5 1.5 0 0 1 1.48 1.25l.36 2.1a1.5 1.5 0 0 1-.43 1.32l-1.15 1.15a11.3 11.3 0 0 0 3.42 3.42l1.15-1.15a1.5 1.5 0 0 1 1.32-.43l2.1.36A1.5 1.5 0 0 1 17 12.5v2.1a1.6 1.6 0 0 1-1.4 1.6c-.45.05-.9.08-1.36.08C8.04 16.28 3.72 11.96 3.72 5.76c0-.46.03-.91.08-1.36Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+      <span>Позвонить</span>
+    </a>
+    <a class="mobile-dock__btn mobile-dock__btn--secondary" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17.5s6-4.7 6-9.5a6 6 0 1 0-12 0c0 4.8 6 9.5 6 9.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="8" r="2" fill="currentColor"/></svg>
+      <span>В 2ГИС</span>
+    </a>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.2 8.4L6.4 11.6L12.8 4.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="toastText">Скопировано</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

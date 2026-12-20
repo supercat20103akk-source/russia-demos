@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Каталог демо-сайтов — 50 бизнесов России</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#F5F4F0; --surface:#FFFFFF; --ink:#171717; --muted:#5C5C62; --accent:#1E3A5F; --done:#0F6E56; --border:#E2E0D8; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+    .wrap{width:min(1320px,calc(100% - 32px));margin:0 auto;padding:32px 0 64px}
+    .top-note{font-size:12px;color:var(--muted);padding:10px 16px;background:#EAE8E0;border-bottom:1px solid var(--border);text-align:center}
+    header{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:24px}
+    h1{margin:0 0 6px;font-size:clamp(26px,4vw,40px);line-height:1.1;letter-spacing:-0.02em}
+    .sub{margin:0;color:var(--muted);font-size:15px}
+    .stats{display:flex;gap:12px;flex-wrap:wrap}
+    .stat{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:12px 18px;min-width:120px}
+    .stat strong{display:block;font-size:24px;font-variant-numeric:tabular-nums}
+    .stat span{font-size:12px;color:var(--muted)}
+    .filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}
+    .filters input,.filters select{font:inherit;padding:10px 14px;border:1px solid var(--border);border-radius:10px;background:var(--surface);color:var(--ink)}
+    .filters input{flex:1;min-width:220px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:8px}
+    .card.is-pending{opacity:.72}
+    .card-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+    .idx{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--muted)}
+    .badge{font-size:11px;font-weight:700;padding:4px 8px;border-radius:999px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:200px}
+    .badge-done{background:#E3F5EE;color:var(--done)}
+    .badge-wait{background:#EFECE6;color:var(--muted)}
+    h3{margin:2px 0 0;font-size:18px;line-height:1.25}
+    .niche{margin:0;color:var(--muted);font-size:13px}
+    .meta{display:flex;justify-content:space-between;font-size:13px;color:var(--ink);margin-top:auto;padding-top:8px;border-top:1px solid #F0EEE8}
+    .actions{display:flex;gap:8px;margin-top:8px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;border-radius:10px;font-size:13px;font-weight:700;text-decoration:none}
+    .btn-primary{background:var(--ink);color:#fff;flex:1}
+    .btn-ghost{border:1px solid var(--border);color:var(--ink);background:transparent}
+    .btn-disabled{background:#F0EEE8;color:#8E8E95;flex:1}
+    .tabular{font-variant-numeric:tabular-nums}
+    .hidden{display:none!important}
+  </style>
+</head>
+<body>
+  <div class="top-note">Демо-концепты, не официальные сайты. Удалим по первой просьбе. Все данные взяты из открытых карточек 2ГИС.</div>
+  <main class="wrap">
+    <header>
+      <div>
+        <h1>50 демо-сайтов для бизнесов России</h1>
+        <p class="sub">Не-IT малый и средний бизнес без собственного сайта · разные визуальные стили</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>50 / 50</strong><span>готовых демо</span></div>
+        <div class="stat"><strong>7</strong><span>городов РФ</span></div>
+      </div>
+    </header>
+    <div class="filters">
+      <input id="q" type="search" placeholder="Поиск по названию, сфере, городу или стилю...">
+      <select id="city"><option value="">Все города</option><option value="Краснодар">Краснодар</option><option value="Калининград">Калининград</option><option value="Самара">Самара</option><option value="Казань">Казань</option><option value="Нижний Новгород">Нижний Новгород</option><option value="Новосибирск">Новосибирск</option><option value="Екатеринбург">Екатеринбург</option></select>
+      <select id="status"><option value="">Все статусы</option><option value="done">Только готовые</option><option value="pending">В очереди</option></select>
+    </div>
+    <section class="grid" id="grid">
+      <article class="card is-done" data-city="Краснодар" data-status="done" data-search="соффиони кофейня / пекарня краснодар warm organic artisanal">
+      <div class="card-top">
+        <span class="idx tabular">01</span>
+        <span class="badge badge-done">Warm Organic Artisanal</span>
+      </div>
+      <h3>Соффиони</h3>
+      <p class="niche">Кофейня / пекарня</p>
+      <div class="meta">
+        <span>Краснодар</span>
+        <span class="tabular">★ 4.8 (4)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/krd-soffioni-bakery/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/krasnodar/firm/70000001119362315" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Краснодар" data-status="done" data-search="хинкали грузинское наследие локальное бистро / хинкальная краснодар gastronomic bistro">
+      <div class="card-top">
+        <span class="idx tabular">02</span>
+        <span class="badge badge-done">Gastronomic Bistro</span>
+      </div>
+      <h3>Хинкали Грузинское наследие</h3>
+      <p class="niche">Локальное бистро / хинкальная</p>
+      <div class="meta">
+        <span>Краснодар</span>
+        <span class="tabular">★ 4.9 (92)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/krd-gruzinskoe-nasledie/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/krasnodar/firm/70000001082779689" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Краснодар" data-status="done" data-search="студия красоты анастасии лубенцовой салон красоты / оформление бровей и ресниц краснодар mineral clay &amp; silk">
+      <div class="card-top">
+        <span class="idx tabular">03</span>
+        <span class="badge badge-done">Mineral Clay &amp; Silk</span>
+      </div>
+      <h3>Студия красоты Анастасии Лубенцовой</h3>
+      <p class="niche">Салон красоты / оформление бровей и ресниц</p>
+      <div class="meta">
+        <span>Краснодар</span>
+        <span class="tabular">★ 4.9 (219)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/krd-lubentsova-beauty/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/krasnodar/firm/70000001057702171" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Краснодар" data-status="done" data-search="ветка цветочный магазин / флористика краснодар botanical gallery">
+      <div class="card-top">
+        <span class="idx tabular">04</span>
+        <span class="badge badge-done">Botanical Gallery</span>
+      </div>
+      <h3>Ветка</h3>
+      <p class="niche">Цветочный магазин / флористика</p>
+      <div class="meta">
+        <span>Краснодар</span>
+        <span class="tabular">★ 4.8 (18)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/krd-vetka-flowers/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/krasnodar/firm/70000001109301501" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Краснодар" data-status="done" data-search="gb-auto автосервис / шиномонтаж краснодар swiss industrial grid">
+      <div class="card-top">
+        <span class="idx tabular">05</span>
+        <span class="badge badge-done">Swiss Industrial Grid</span>
+      </div>
+      <h3>Gb-auto</h3>
+      <p class="niche">Автосервис / шиномонтаж</p>
+      <div class="meta">
+        <span>Краснодар</span>
+        <span class="tabular">★ 5 (12)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/krd-gb-auto/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Калининград" data-status="done" data-search="булочки ранней пташки кафе-пекарня калининград crisp monochrome editorial">
+      <div class="card-top">
+        <span class="idx tabular">06</span>
+        <span class="badge badge-done">Crisp Monochrome Editorial</span>
+      </div>
+      <h3>Булочки ранней пташки</h3>
+      <p class="niche">Кафе-пекарня</p>
+      <div class="meta">
+        <span>Калининград</span>
+        <span class="tabular">★ 5 (617)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kgd-bulochki-rannei-ptashki/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kaliningrad/firm/70000001068656223" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Калининград" data-status="done" data-search="xl меняем на xs студия массажа калининград soft sage wellness">
+      <div class="card-top">
+        <span class="idx tabular">07</span>
+        <span class="badge badge-done">Soft Sage Wellness</span>
+      </div>
+      <h3>Xl меняем на Xs</h3>
+      <p class="niche">Студия массажа</p>
+      <div class="meta">
+        <span>Калининград</span>
+        <span class="tabular">★ 4.7 (65)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kgd-xl-menyaem-na-xs/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kaliningrad/firm/70000001077532411" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Калининград" data-status="done" data-search="vrezka39 компания по врезке дверной фурнитуры калининград neo-craft blueprint">
+      <div class="card-top">
+        <span class="idx tabular">08</span>
+        <span class="badge badge-done">Neo-Craft Blueprint</span>
+      </div>
+      <h3>Vrezka39</h3>
+      <p class="niche">Компания по врезке дверной фурнитуры</p>
+      <div class="meta">
+        <span>Калининград</span>
+        <span class="tabular">★ 5 (9)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kgd-vrezka39/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kaliningrad/firm/70000001046661591" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Калининград" data-status="done" data-search="букетты от джульетты магазин цветов калининград warm terracotta craft">
+      <div class="card-top">
+        <span class="idx tabular">09</span>
+        <span class="badge badge-done">Warm Terracotta Craft</span>
+      </div>
+      <h3>Букетты от Джульетты</h3>
+      <p class="niche">Магазин цветов</p>
+      <div class="meta">
+        <span>Калининград</span>
+        <span class="tabular">★ 5 (55)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kgd-buketty-ot-dzhuletty/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kaliningrad/firm/70000001115418950" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Калининград" data-status="done" data-search="freezeавто39 обслуживание автомобильных климатических систем / автосервис калининград dark graphite precision">
+      <div class="card-top">
+        <span class="idx tabular">10</span>
+        <span class="badge badge-done">Dark Graphite Precision</span>
+      </div>
+      <h3>FreezeАвто39</h3>
+      <p class="niche">Обслуживание автомобильных климатических систем / автосервис</p>
+      <div class="meta">
+        <span>Калининград</span>
+        <span class="tabular">★ 5 (74)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kgd-freezeavto39/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kaliningrad/firm/70000001100128446" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Самара" data-status="done" data-search="шкурка деревообработка / столярная мастерская и ремонт мебели самара heritage nature paper">
+      <div class="card-top">
+        <span class="idx tabular">11</span>
+        <span class="badge badge-done">Heritage Nature Paper</span>
+      </div>
+      <h3>Шкурка</h3>
+      <p class="niche">Деревообработка / столярная мастерская и ремонт мебели</p>
+      <div class="meta">
+        <span>Самара</span>
+        <span class="tabular">★ 5 (1)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/smr-shkurka/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/samara/firm/70000001102872774" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Самара" data-status="done" data-search="спутник баня / сауна (оздоровительный комплекс) самара deep navy thermal">
+      <div class="card-top">
+        <span class="idx tabular">12</span>
+        <span class="badge badge-done">Deep Navy Thermal</span>
+      </div>
+      <h3>Спутник</h3>
+      <p class="niche">Баня / сауна (оздоровительный комплекс)</p>
+      <div class="meta">
+        <span>Самара</span>
+        <span class="tabular">★ 4.8 (45)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/smr-sputnik-sauna/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/samara/firm/2533803072607429" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Самара" data-status="done" data-search="территория взгляда салон оптики самара nordic clinical minimal">
+      <div class="card-top">
+        <span class="idx tabular">13</span>
+        <span class="badge badge-done">Nordic Clinical Minimal</span>
+      </div>
+      <h3>Территория Взгляда</h3>
+      <p class="niche">Салон оптики</p>
+      <div class="meta">
+        <span>Самара</span>
+        <span class="tabular">★ 5 (73)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/smr-territoriya-vzglyada/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/samara/firm/70000001069180830" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Самара" data-status="done" data-search="форман барбершоп самара editorial luxury atelier">
+      <div class="card-top">
+        <span class="idx tabular">14</span>
+        <span class="badge badge-done">Editorial Luxury Atelier</span>
+      </div>
+      <h3>Форман</h3>
+      <p class="niche">Барбершоп</p>
+      <div class="meta">
+        <span>Самара</span>
+        <span class="tabular">★ 5 (52)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/smr-forman-barbershop/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/samara/firm/70000001114028934" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Самара" data-status="done" data-search="барака ателье / ремонт одежды самара ivory tailoring studio">
+      <div class="card-top">
+        <span class="idx tabular">15</span>
+        <span class="badge badge-done">Ivory Tailoring Studio</span>
+      </div>
+      <h3>Барака</h3>
+      <p class="niche">Ателье / ремонт одежды</p>
+      <div class="meta">
+        <span>Самара</span>
+        <span class="tabular">★ 4.9 (24)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/smr-baraka-atelie/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/samara/firm/70000001063839594" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="инжир пекарня халяль казань warm spice bakery">
+      <div class="card-top">
+        <span class="idx tabular">16</span>
+        <span class="badge badge-done">Warm Spice Bakery</span>
+      </div>
+      <h3>Инжир</h3>
+      <p class="niche">Пекарня халяль</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 4.7 (66)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-inzhir-pekarnya/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001025435834" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="плюшка кафе-пекарня казань buttercream bistro">
+      <div class="card-top">
+        <span class="idx tabular">17</span>
+        <span class="badge badge-done">Buttercream Bistro</span>
+      </div>
+      <h3>Плюшка</h3>
+      <p class="niche">Кафе-пекарня</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 4.9 (92)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-plyushka-kafe-pekarnya/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001083494639" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="дзен барбер барбершопы казань hardware matte dark">
+      <div class="card-top">
+        <span class="idx tabular">18</span>
+        <span class="badge badge-done">Hardware Matte Dark</span>
+      </div>
+      <h3>Дзен Барбер</h3>
+      <p class="niche">Барбершопы</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 5 (201)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-dzen-barber/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001060063147" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="муфаса барбершоп казань warm amber leather">
+      <div class="card-top">
+        <span class="idx tabular">19</span>
+        <span class="badge badge-done">Warm Amber Leather</span>
+      </div>
+      <h3>Муфаса</h3>
+      <p class="niche">Барбершоп</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 5 (172)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-mufasa-barbershop/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001047074939" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="люкс букет цветы казань blush linen florist">
+      <div class="card-top">
+        <span class="idx tabular">20</span>
+        <span class="badge badge-done">Blush Linen Florist</span>
+      </div>
+      <h3>Люкс Букет</h3>
+      <p class="niche">Цветы</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 4.7 (53)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-lyuks-buket/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001094603239" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="твой флорист магазин цветов и шаров казань fresh mint botanical">
+      <div class="card-top">
+        <span class="idx tabular">21</span>
+        <span class="badge badge-done">Fresh Mint Botanical</span>
+      </div>
+      <h3>Твой флорист</h3>
+      <p class="niche">Магазин цветов и шаров</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 4.8 (23)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-tvoy-florist/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001105084650" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="на драйве техцентр казань cobalt precision tech">
+      <div class="card-top">
+        <span class="idx tabular">22</span>
+        <span class="badge badge-done">Cobalt Precision Tech</span>
+      </div>
+      <h3>На Драйве</h3>
+      <p class="niche">Техцентр</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 5 (15)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-na-drayve/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001065071445" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="бокс №7 автосервис казань raw concrete garage">
+      <div class="card-top">
+        <span class="idx tabular">23</span>
+        <span class="badge badge-done">Raw Concrete Garage</span>
+      </div>
+      <h3>Бокс №7</h3>
+      <p class="niche">Автосервис</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 4.3 (7)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-boks-7/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001105628963" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="стрекоза ателье по пошиву гимнастических купальников казань silky pearl atelier">
+      <div class="card-top">
+        <span class="idx tabular">24</span>
+        <span class="badge badge-done">Silky Pearl Atelier</span>
+      </div>
+      <h3>Стрекоза</h3>
+      <p class="niche">Ателье по пошиву гимнастических купальников</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 4 (7)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-strekoza/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/2956015536756978" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Казань" data-status="done" data-search="туран мебель компания по ремонту мебели казань walnut upholstery craft">
+      <div class="card-top">
+        <span class="idx tabular">25</span>
+        <span class="badge badge-done">Walnut Upholstery Craft</span>
+      </div>
+      <h3>Туран мебель</h3>
+      <p class="niche">Компания по ремонту мебели</p>
+      <div class="meta">
+        <span>Казань</span>
+        <span class="tabular">★ 5 (3)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/kazan-turan-mebel/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/kazan/firm/70000001065621146" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="дубки сауна нижний новгород nordic cedar bath">
+      <div class="card-top">
+        <span class="idx tabular">26</span>
+        <span class="badge badge-done">Nordic Cedar Bath</span>
+      </div>
+      <h3>Дубки</h3>
+      <p class="niche">Сауна</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 4.4 (124)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-dubki-sauna/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001046514760" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="здравая баня на дровах нижний новгород birch steam sanctuary">
+      <div class="card-top">
+        <span class="idx tabular">27</span>
+        <span class="badge badge-done">Birch Steam Sanctuary</span>
+      </div>
+      <h3>Здравая</h3>
+      <p class="niche">Баня на дровах</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 4.9 (52)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-zdravaya-banya/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001059469974" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="семейный кабинет здоровых стоп кругловой наталии подолог нижний новгород clean pearl clinical">
+      <div class="card-top">
+        <span class="idx tabular">28</span>
+        <span class="badge badge-done">Clean Pearl Clinical</span>
+      </div>
+      <h3>Семейный кабинет здоровых стоп Кругловой Наталии</h3>
+      <p class="niche">Подолог</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 5 (8)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-kruglova-podolog/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001116472972" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="галерея оптики салон оптики нижний новгород architectural frame gallery">
+      <div class="card-top">
+        <span class="idx tabular">29</span>
+        <span class="badge badge-done">Architectural Frame Gallery</span>
+      </div>
+      <h3>Галерея оптики</h3>
+      <p class="niche">Салон оптики</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 4.5 (26)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-galereya-optiki/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001006157788" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="ресурс 52 мастерская керамики нижний новгород raw clay atelier">
+      <div class="card-top">
+        <span class="idx tabular">30</span>
+        <span class="badge badge-done">Raw Clay Atelier</span>
+      </div>
+      <h3>Ресурс 52</h3>
+      <p class="niche">Мастерская керамики</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 5 (5)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-resurs-52/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001087866156" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="глазурь студия керамики нижний новгород glazed stoneware editorial">
+      <div class="card-top">
+        <span class="idx tabular">31</span>
+        <span class="badge badge-done">Glazed Stoneware Editorial</span>
+      </div>
+      <h3>Глазурь</h3>
+      <p class="niche">Студия керамики</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 5 (2)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-glazur-keramika/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001076734607" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="стройшмель служба ремонта квартир нижний новгород architectural swiss clean">
+      <div class="card-top">
+        <span class="idx tabular">32</span>
+        <span class="badge badge-done">Architectural Swiss Clean</span>
+      </div>
+      <h3>СтройШмель</h3>
+      <p class="niche">Служба ремонта квартир</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 5 (7)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-stroyshmel-remont/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001120170472" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="студия окон артема попова окна нижний новгород daylight minimal glass">
+      <div class="card-top">
+        <span class="idx tabular">33</span>
+        <span class="badge badge-done">Daylight Minimal Glass</span>
+      </div>
+      <h3>Студия окон Артема Попова</h3>
+      <p class="niche">Окна</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 4.7 (130)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-studiya-okon-popova/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001052997922" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="булки есть пекарни / кофейни нижний новгород brioche morning paper">
+      <div class="card-top">
+        <span class="idx tabular">34</span>
+        <span class="badge badge-done">Brioche Morning Paper</span>
+      </div>
+      <h3>Булки есть</h3>
+      <p class="niche">Пекарни / Кофейни</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 4.9 (26)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-bulki-est/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001112732737" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Нижний Новгород" data-status="done" data-search="fratelli кофейня нижний новгород milanese espresso bar">
+      <div class="card-top">
+        <span class="idx tabular">35</span>
+        <span class="badge badge-done">Milanese Espresso Bar</span>
+      </div>
+      <h3>Fratelli</h3>
+      <p class="niche">Кофейня</p>
+      <div class="meta">
+        <span>Нижний Новгород</span>
+        <span class="tabular">★ 4.6 (95)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nn-fratelli-coffee/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/n_novgorod/firm/70000001028418061" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Новосибирск" data-status="done" data-search="будь проще барбершоп / мужские стрижки новосибирск editorial monochrome club">
+      <div class="card-top">
+        <span class="idx tabular">36</span>
+        <span class="badge badge-done">Editorial Monochrome Club</span>
+      </div>
+      <h3>Будь проще</h3>
+      <p class="niche">Барбершоп / мужские стрижки</p>
+      <div class="meta">
+        <span>Новосибирск</span>
+        <span class="tabular">★ 4.9 (327)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nsk-bud-proshche/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/novosibirsk/firm/70000001052930835" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Новосибирск" data-status="done" data-search="pro_авто детейлинг / автосервис / кузовной ремонт новосибирск satin graphite studio">
+      <div class="card-top">
+        <span class="idx tabular">37</span>
+        <span class="badge badge-done">Satin Graphite Studio</span>
+      </div>
+      <h3>Pro_Авто</h3>
+      <p class="niche">Детейлинг / автосервис / кузовной ремонт</p>
+      <div class="meta">
+        <span>Новосибирск</span>
+        <span class="tabular">★ 4.9 (130)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nsk-pro-avto/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/novosibirsk/firm/70000001087533972" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Новосибирск" data-status="done" data-search="pink цветочный магазин / флористика новосибирск velvet petal editorial">
+      <div class="card-top">
+        <span class="idx tabular">38</span>
+        <span class="badge badge-done">Velvet Petal Editorial</span>
+      </div>
+      <h3>Pink</h3>
+      <p class="niche">Цветочный магазин / флористика</p>
+      <div class="meta">
+        <span>Новосибирск</span>
+        <span class="tabular">★ 4.8 (95)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nsk-pink-cvety/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/novosibirsk/firm/70000001077294647" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Новосибирск" data-status="done" data-search="sveti фитнес / йога / танцы / единоборства новосибирск sunlit linen calm">
+      <div class="card-top">
+        <span class="idx tabular">39</span>
+        <span class="badge badge-done">Sunlit Linen Calm</span>
+      </div>
+      <h3>Sveti</h3>
+      <p class="niche">Фитнес / йога / танцы / единоборства</p>
+      <div class="meta">
+        <span>Новосибирск</span>
+        <span class="tabular">★ 5 (71)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nsk-sveti-yoga/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/novosibirsk/firm/70000001103374328" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Новосибирск" data-status="done" data-search="масис ремонт бытовой техники / часов / ювелирная мастерская новосибирск horology brass atelier">
+      <div class="card-top">
+        <span class="idx tabular">40</span>
+        <span class="badge badge-done">Horology Brass Atelier</span>
+      </div>
+      <h3>Масис</h3>
+      <p class="niche">Ремонт бытовой техники / часов / ювелирная мастерская</p>
+      <div class="meta">
+        <span>Новосибирск</span>
+        <span class="tabular">★ 5 (116)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/nsk-masis-remont/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/novosibirsk/firm/141265770527922" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="дубрава столярная мастерская / деревообработка екатеринбург timber craft minimal">
+      <div class="card-top">
+        <span class="idx tabular">41</span>
+        <span class="badge badge-done">Timber Craft Minimal</span>
+      </div>
+      <h3>Дубрава</h3>
+      <p class="niche">Столярная мастерская / деревообработка</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 3 (6)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-dubrava/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001051637164" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="mansur мебель на заказ / мебельная компания екатеринбург modern interior lookbook">
+      <div class="card-top">
+        <span class="idx tabular">42</span>
+        <span class="badge badge-done">Modern Interior Lookbook</span>
+      </div>
+      <h3>Mansur</h3>
+      <p class="niche">Мебель на заказ / мебельная компания</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 5 (22)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-mansur/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001063065322" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="наше тело всегда говорит с нами студия массажа и spa екатеринбург warm stone ritual">
+      <div class="card-top">
+        <span class="idx tabular">43</span>
+        <span class="badge badge-done">Warm Stone Ritual</span>
+      </div>
+      <h3>Наше тело всегда говорит с нами</h3>
+      <p class="niche">Студия массажа и SPA</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ —</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-nashe-telo/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001102606654" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="студия массажа студия массажа / массажист екатеринбург eucalyptus soft spa">
+      <div class="card-top">
+        <span class="idx tabular">44</span>
+        <span class="badge badge-done">Eucalyptus Soft Spa</span>
+      </div>
+      <h3>Студия массажа</h3>
+      <p class="niche">Студия массажа / массажист</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 5 (10)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-studiya-massazha-elmash/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001103663699" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="wooly груминг-салон / уход за животными екатеринбург playful cream boutique">
+      <div class="card-top">
+        <span class="idx tabular">45</span>
+        <span class="badge badge-done">Playful Cream Boutique</span>
+      </div>
+      <h3>Wooly</h3>
+      <p class="niche">Груминг-салон / уход за животными</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ —</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-wooly/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001118231011" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="трава зоопространство и студия груминга екатеринбург meadow botanical grooming">
+      <div class="card-top">
+        <span class="idx tabular">46</span>
+        <span class="badge badge-done">Meadow Botanical Grooming</span>
+      </div>
+      <h3>Трава</h3>
+      <p class="niche">Зоопространство и студия груминга</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 5 (40)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-trava/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001084474267" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="хинкали lab бистро / кафе грузинской кухни екатеринбург tbilisi wine &amp; dough">
+      <div class="card-top">
+        <span class="idx tabular">47</span>
+        <span class="badge badge-done">Tbilisi Wine &amp; Dough</span>
+      </div>
+      <h3>Хинкали Lab</h3>
+      <p class="niche">Бистро / кафе грузинской кухни</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 4.7 (187)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-hinkali-lab/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001106116871" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="белочка кондитерский цех / кондитерская екатеринбург patisserie pastel classic">
+      <div class="card-top">
+        <span class="idx tabular">48</span>
+        <span class="badge badge-done">Patisserie Pastel Classic</span>
+      </div>
+      <h3>Белочка</h3>
+      <p class="niche">Кондитерский цех / кондитерская</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 3.8 (104)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-belochka/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/1267165676198552" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="премьер автомойка и шиномонтажная мастерская екатеринбург hydro chrome clean">
+      <div class="card-top">
+        <span class="idx tabular">49</span>
+        <span class="badge badge-done">Hydro Chrome Clean</span>
+      </div>
+      <h3>Премьер</h3>
+      <p class="niche">Автомойка и шиномонтажная мастерская</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 4.2 (162)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-premier-avtomoyka/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001021496923" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+<article class="card is-done" data-city="Екатеринбург" data-status="done" data-search="шинка пионерка шиномонтаж екатеринбург asphalt precision studio">
+      <div class="card-top">
+        <span class="idx tabular">50</span>
+        <span class="badge badge-done">Asphalt Precision Studio</span>
+      </div>
+      <h3>Шинка пионерка</h3>
+      <p class="niche">Шиномонтаж</p>
+      <div class="meta">
+        <span>Екатеринбург</span>
+        <span class="tabular">★ 5 (10)</span>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="./sites/ekb-shinka-pionerka/index.html">Открыть демо</a>
+        <a class="btn btn-ghost" href="https://2gis.ru/ekaterinburg/firm/70000001101931401" target="_blank" rel="noopener noreferrer">2ГИС</a>
+      </div>
+    </article>
+    </section>
+  </main>
+  <script>
+    const q = document.getElementById('q'), city = document.getElementById('city'), status = document.getElementById('status');
+    const cards = [...document.querySelectorAll('.card')];
+    function filter(){
+      const term = q.value.trim().toLowerCase();
+      const c = city.value, s = status.value;
+      cards.forEach(el => {
+        const ok = (!term || el.dataset.search.includes(term)) && (!c || el.dataset.city === c) && (!s || el.dataset.status === s);
+        el.classList.toggle('hidden', !ok);
+      });
+    }
+    q.addEventListener('input', filter); city.addEventListener('change', filter); status.addEventListener('change', filter);
+  </script>
+</body>
+</html>

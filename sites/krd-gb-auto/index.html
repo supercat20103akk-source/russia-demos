@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Gb-auto — Автосервис и шиномонтаж в Краснодаре</title>
+  <meta name="description" content="Демо-страница автосервиса и шиномонтажа Gb-auto в Краснодаре: шиномонтаж R13–R18, ремонт проколов, замена масла АКПП. Адрес, режим работы и прайс по данным 2ГИС.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Unbounded:wght@500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Индикатор прогресса скролла -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Демо-плашка -->
+  <div class="demo-bar" role="region" aria-label="Уведомление о демо-версии">
+    <div class="container demo-bar__inner">
+      <div class="demo-bar__text">
+        <span class="demo-bar__dot" aria-hidden="true"></span>
+        <span>Демо-концепт, не официальный сайт. Удалим по первой просьбе.</span>
+      </div>
+      <a class="demo-bar__link" href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer">
+        <span>Источник: 2ГИС</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M7 17L17 7M17 7H8M17 7V16"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-grid">
+      <a href="#top" class="brand" aria-label="Gb-auto, на главную">
+        <span class="brand__mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4">
+            <rect x="3" y="3" width="18" height="18"/>
+            <path d="M3 9h18M9 3v18"/>
+          </svg>
+        </span>
+        <span class="brand__name">Gb-auto</span>
+        <span class="brand__tag">КРД</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <a href="#services" class="nav-link" data-section="services">Услуги</a>
+        <a href="#calculator" class="nav-link" data-section="calculator">Расчёт</a>
+        <a href="#reviews" class="nav-link" data-section="reviews">Отзывы</a>
+        <a href="#contacts" class="nav-link" data-section="contacts">Контакты</a>
+      </nav>
+
+      <a href="tel:+79186783978" class="header-phone tabular">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+        </svg>
+        <span>+7 918 678-39-78</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-label="Главный экран">
+      <div class="hero-grid">
+        <div class="hero-main">
+          <div class="meta-row reveal">
+            <span class="badge badge--lime">Автосервис / шиномонтаж</span>
+            <span class="mono-meta">Краснодар · 350900</span>
+          </div>
+
+          <h1 class="hero-title reveal">Gb-auto</h1>
+
+          <p class="hero-lead reveal">
+            Шиномонтаж R13–R18, ремонт проколов универсальным пластырем и замена масла АКПП. Прикубанский округ, м-н Горхутор.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a href="tel:+79186783978" class="btn btn--primary tabular">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+              </svg>
+              <span>Позвонить</span>
+            </a>
+            <a href="https://wa.me/79186783978" target="_blank" rel="noopener noreferrer" class="btn btn--dark">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+              <span>WhatsApp</span>
+            </a>
+            <a href="#services" class="btn btn--ghost">
+              <span>Смотреть прайс</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero-stats reveal">
+            <div class="stat-cell">
+              <div class="stat-label">Рейтинг · 2ГИС</div>
+              <div class="stat-value tabular">
+                <span class="stat-score">5.0</span>
+                <span class="stat-sub">/ 5 · 12 отзывов</span>
+              </div>
+            </div>
+            <div class="stat-cell">
+              <div class="stat-label">Режим работы</div>
+              <div class="stat-value stat-value--sm tabular">Пн — Пт 09:00–18:00</div>
+              <div class="stat-note">Сб — Вс Выходной</div>
+            </div>
+            <div class="stat-cell stat-cell--wide">
+              <div class="stat-label">Адрес и ориентир</div>
+              <div class="stat-value stat-value--sm">Бирюзовая улица, 1а, 1 этаж</div>
+              <div class="stat-note">Бирюзовая (2 мин, 200 м)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Архитектурная сводка по реальным данным (без canvas и симуляторов) -->
+        <aside class="hero-panel reveal" id="heroPanel" aria-label="Краткая сводка и ориентиры по ценам">
+          <div class="hero-panel__glow" aria-hidden="true"></div>
+          <div class="hero-panel__inner">
+            <div class="hero-panel__top">
+              <span class="status-pill" id="openStatus" data-open="unknown">
+                <span class="status-pill__dot" aria-hidden="true"></span>
+                <span id="openStatusText">Пн–Пт 09:00–18:00</span>
+              </span>
+              <a href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer" class="hero-panel__source">
+                <span>2ГИС</span>
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M7 17L17 7M17 7H8M17 7V16"/>
+                </svg>
+              </a>
+            </div>
+
+            <div class="hero-panel__rating">
+              <div class="rating-big tabular">5.0</div>
+              <div class="rating-meta">
+                <div class="stars" aria-label="Оценка 5 из 5">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                </div>
+                <span class="rating-caption">12 отзывов на 2ГИС</span>
+              </div>
+            </div>
+
+            <div class="hero-panel__prices" aria-label="Ориентиры по ценам">
+              <div class="price-anchor">
+                <span class="price-anchor__name">Шиномонтаж 4 колёс R13–R18</span>
+                <span class="price-anchor__val tabular">от 2 000 ₽</span>
+              </div>
+              <div class="price-anchor">
+                <span class="price-anchor__name">Ремонт прокола (R15–R16)</span>
+                <span class="price-anchor__val tabular">от 800 ₽</span>
+              </div>
+              <div class="price-anchor">
+                <span class="price-anchor__name">Замена масла АКПП</span>
+                <span class="price-anchor__val tabular">от 1 550 ₽</span>
+              </div>
+            </div>
+
+            <div class="hero-panel__foot">
+              <a href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer" class="btn btn--lime btn--block">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Открыть в 2ГИС</span>
+              </a>
+              <a href="#calculator" class="panel-link">
+                <span>Собрать предварительный расчёт</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Бегущая строка с реальными фактами -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <div class="marquee__group">
+            <span>Шиномонтаж R13–R18</span>
+            <span class="marquee__sep"></span>
+            <span>Ремонт проколов пластырем</span>
+            <span class="marquee__sep"></span>
+            <span>Замена масла АКПП</span>
+            <span class="marquee__sep"></span>
+            <span>Пн — Пт 09:00–18:00</span>
+            <span class="marquee__sep"></span>
+            <span>Оплата картой и по QR-коду</span>
+            <span class="marquee__sep"></span>
+            <span>Рейтинг 5.0 в 2ГИС</span>
+            <span class="marquee__sep"></span>
+          </div>
+          <div class="marquee__group">
+            <span>Шиномонтаж R13–R18</span>
+            <span class="marquee__sep"></span>
+            <span>Ремонт проколов пластырем</span>
+            <span class="marquee__sep"></span>
+            <span>Замена масла АКПП</span>
+            <span class="marquee__sep"></span>
+            <span>Пн — Пт 09:00–18:00</span>
+            <span class="marquee__sep"></span>
+            <span>Оплата картой и по QR-коду</span>
+            <span class="marquee__sep"></span>
+            <span>Рейтинг 5.0 в 2ГИС</span>
+            <span class="marquee__sep"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Что отмечают клиенты -->
+    <section class="section praise-section" aria-label="Преимущества по отзывам">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label mono-label--orange">По данным 12 отзывов в 2ГИС</span>
+          <h2 class="section-title">За что выбирают Gb-auto</h2>
+        </div>
+
+        <div class="praise-grid">
+          <article class="praise-card reveal">
+            <div class="praise-card__top">
+              <span class="praise-num tabular">01</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="3"/>
+                <path d="M12 3v3M12 18v3M3 12h3M18 12h3"/>
+              </svg>
+            </div>
+            <p class="praise-card__text">Быстрый шиномонтаж и попутная проверка состояния узлов авто</p>
+          </article>
+
+          <article class="praise-card reveal">
+            <div class="praise-card__top">
+              <span class="praise-num tabular">02</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/>
+              </svg>
+            </div>
+            <p class="praise-card__text">Качественная диагностика и ремонт ходовой части</p>
+          </article>
+
+          <article class="praise-card reveal">
+            <div class="praise-card__top">
+              <span class="praise-num tabular">03</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <p class="praise-card__text">Адекватные цены и готовность принять при срочной поломке</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Прайс-лист и фильтры -->
+    <section class="section services-section" id="services" aria-labelledby="servicesTitle">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="mono-label">Прайс из карточки 2ГИС</span>
+            <h2 class="section-title" id="servicesTitle">Услуги и цены</h2>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Фильтр услуг">
+            <button type="button" class="filter-tab is-active" role="tab" aria-selected="true" data-filter="all">
+              Все <span class="tab-count tabular">9</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="tire">
+              Шиномонтаж <span class="tab-count tabular">5</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="puncture">
+              Проколы <span class="tab-count tabular">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" data-filter="atf">
+              Масло АКПП <span class="tab-count tabular">2</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="service-list reveal" id="serviceList">
+          <div class="service-row" data-category="tire" data-service-id="tire-r13">
+            <div class="service-row__info">
+              <span class="service-row__cat">Шиномонтаж</span>
+              <h3 class="service-row__name">Шиномонтаж 4-х колес R13, включая балансировку, снятие и установку колес, проверку давления</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">2 000 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="tire-r13" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="tire" data-service-id="tire-r15">
+            <div class="service-row__info">
+              <span class="service-row__cat">Шиномонтаж</span>
+              <h3 class="service-row__name">Шиномонтаж 4-х колес R15, включая балансировку, снятие и установку колес, проверку давления</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">2 200 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="tire-r15" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="tire" data-service-id="tire-r16">
+            <div class="service-row__info">
+              <span class="service-row__cat">Шиномонтаж</span>
+              <h3 class="service-row__name">Шиномонтаж 4-х колес R16, включая балансировку, снятие и установку колес, проверку давления</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">2 400 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="tire-r16" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="tire" data-service-id="tire-r17">
+            <div class="service-row__info">
+              <span class="service-row__cat">Шиномонтаж</span>
+              <h3 class="service-row__name">Шиномонтаж 4-х колес R17, включая балансировку, снятие и установку колес, проверку давления</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">2 600 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="tire-r17" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="tire" data-service-id="tire-r18">
+            <div class="service-row__info">
+              <span class="service-row__cat">Шиномонтаж</span>
+              <h3 class="service-row__name">Шиномонтаж 4-х колес R18, включая балансировку, снятие и установку колес, проверку давления</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">3 000 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="tire-r18" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="puncture" data-service-id="puncture-r15">
+            <div class="service-row__info">
+              <span class="service-row__cat">Проколы</span>
+              <h3 class="service-row__name">Ремонт прокола колеса R15 универсальным пластырем</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">800 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="puncture-r15" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="puncture" data-service-id="puncture-r16">
+            <div class="service-row__info">
+              <span class="service-row__cat">Проколы</span>
+              <h3 class="service-row__name">Ремонт прокола колеса R16 универсальным пластырем</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">850 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="puncture-r16" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="atf" data-service-id="atf-no-filter">
+            <div class="service-row__info">
+              <span class="service-row__cat">Масло АКПП</span>
+              <h3 class="service-row__name">Масло АКПП - замена методом слива и долива. Без замены фильтра</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">1 550 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="atf-no-filter" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="atf" data-service-id="atf-with-filter">
+            <div class="service-row__info">
+              <span class="service-row__cat">Масло АКПП</span>
+              <h3 class="service-row__name">Масло АКПП - замена методом слива и долива. Включена замена фильтра в поддоне.</h3>
+            </div>
+            <div class="service-row__right">
+              <span class="service-row__price tabular">4 800 ₽</span>
+              <button type="button" class="add-btn" data-toggle-id="atf-with-filter" aria-pressed="false">
+                <span class="add-btn__label">В расчёт</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="price-footnote">
+          Цены приведены по данным карточки в <a href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer" class="inline-link">2ГИС</a>. Стоимость работ, не указанных в списке (например, диагностики или ремонта ходовой), уточняйте по телефону.
+        </p>
+      </div>
+    </section>
+
+    <!-- Интерактивный расчёт сметы по реальному прайсу -->
+    <section class="section calc-section" id="calculator" aria-labelledby="calcTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label mono-label--orange">Интерактивная смета</span>
+          <h2 class="section-title" id="calcTitle">Предварительный расчёт</h2>
+          <p class="section-sub">Отметьте нужные позиции из прайса, чтобы сразу увидеть сумму и отправить список в WhatsApp или скопировать.</p>
+        </div>
+
+        <div class="calc-grid reveal">
+          <div class="calc-choices" id="calcChoices" role="group" aria-label="Выбор услуг для расчёта">
+            <!-- Наполняется синхронно из app.js по реальным данным -->
+          </div>
+
+          <aside class="calc-summary" aria-label="Итог расчёта">
+            <div class="calc-summary__head">
+              <span class="mono-label mono-label--light">Выбранные услуги</span>
+              <button type="button" class="clear-btn" id="clearCalcBtn" hidden>Сбросить</button>
+            </div>
+
+            <div class="calc-summary__list" id="calcSelectedList">
+              <p class="calc-empty">Пока ничего не выбрано. Нажмите на услугу слева или в прайсе выше.</p>
+            </div>
+
+            <div class="calc-summary__total">
+              <span class="calc-summary__total-label">Итого по прайсу</span>
+              <span class="calc-summary__total-val tabular" id="calcTotal">0 ₽</span>
+            </div>
+
+            <div class="calc-summary__actions">
+              <a href="https://wa.me/79186783978" target="_blank" rel="noopener noreferrer" class="btn btn--lime btn--block" id="calcWhatsappBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>Отправить в WhatsApp</span>
+              </a>
+              <button type="button" class="btn btn--outline-light btn--block" id="copyCalcBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="1"/>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                </svg>
+                <span>Скопировать расчёт</span>
+              </button>
+            </div>
+
+            <p class="calc-note">Расчёт предварительный по прайсу 2ГИС. Актуальные цены и запись — по телефону +7 918 678-39-78.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Отзывы (строго пересказом, без имён авторов) -->
+    <section class="section reviews-section" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <span class="mono-label">Пересказ отзывов без имён авторов</span>
+            <h2 class="section-title" id="reviewsTitle">Что говорят о сервисе</h2>
+          </div>
+
+          <a href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer" class="rating-pill">
+            <span class="rating-pill__score tabular">5.0</span>
+            <span class="rating-pill__meta">12 отзывов · 2ГИС</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <path d="M7 17L17 7M17 7H8M17 7V16"/>
+            </svg>
+          </a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <span class="badge badge--outline">Шиномонтаж и осмотр</span>
+              <div class="stars stars--orange" aria-label="Оценка 5 из 5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+            <p class="review-card__text">
+              Отмечают быстрый и качественный шиномонтаж (около 30 минут), а также попутную проверку состояния колодок, дисков и осмотр автомобиля на подъёмнике.
+            </p>
+            <div class="review-card__foot">
+              <span>Источник: 2ГИС</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <span class="badge badge--outline">Диагностика и цены</span>
+              <div class="stars stars--orange" aria-label="Оценка 5 из 5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+            <p class="review-card__text">
+              Хвалят адекватные цены и быстрое выявление и устранение причины ошибки двигателя.
+            </p>
+            <div class="review-card__foot">
+              <span>Источник: 2ГИС</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__head">
+              <span class="badge badge--outline">Ходовая и запись</span>
+              <div class="stars stars--orange" aria-label="Оценка 5 из 5">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              </div>
+            </div>
+            <p class="review-card__text">
+              Отмечают качественный ремонт ходовой части и готовность мастеров найти окно для записи при внезапной поломке.
+            </p>
+            <div class="review-card__foot">
+              <span>Источник: 2ГИС</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты и карточка адреса (без псевдо-схем маршрута) -->
+    <section class="section contacts-section" id="contacts" aria-labelledby="contactsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="mono-label mono-label--orange">Связь и проезд</span>
+          <h2 class="section-title" id="contactsTitle">Контакты и адрес</h2>
+        </div>
+
+        <div class="contacts-grid reveal">
+          <div class="contact-card">
+            <div class="contact-block">
+              <span class="mono-label">Адрес</span>
+              <p class="contact-address" id="addressText">Бирюзовая улица, 1а, 1 этаж, Горхутор м-н, Прикубанский округ, Краснодар, 350900</p>
+              <div class="contact-landmark">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Остановка / ориентир: <strong>Бирюзовая (2 мин, 200 м)</strong></span>
+              </div>
+            </div>
+
+            <div class="contact-split">
+              <div class="contact-block">
+                <span class="mono-label">Режим работы</span>
+                <p class="contact-hours tabular">Пн — Пт 09:00–18:00</p>
+                <p class="contact-hours-muted">Сб — Вс Выходной</p>
+              </div>
+              <div class="contact-block">
+                <span class="mono-label">Способы оплаты</span>
+                <ul class="payment-list" aria-label="Способы оплаты">
+                  <li>Оплата картой</li>
+                  <li>Наличный расчёт</li>
+                  <li>Оплата через банк</li>
+                  <li>Оплата по QR-коду</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-actions-card">
+            <div class="contact-phone-box">
+              <span class="mono-label">Телефон для записи</span>
+              <a href="tel:+79186783978" class="big-phone tabular">+7 918 678-39-78</a>
+            </div>
+
+            <div class="action-stack">
+              <a href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--block">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+                </svg>
+                <span>Открыть в 2ГИС / Построить маршрут</span>
+              </a>
+
+              <div class="action-pair">
+                <button type="button" class="btn btn--ghost btn--block" id="copyAddressBtn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="1"/>
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span>Скопировать адрес</span>
+                </button>
+                <button type="button" class="btn btn--ghost btn--block" id="copyPhoneBtn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                  <span>Скопировать телефон</span>
+                </button>
+              </div>
+
+              <div class="action-pair">
+                <a href="https://wa.me/79186783978" target="_blank" rel="noopener noreferrer" class="btn btn--dark btn--block">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                  <span>Написать в WhatsApp</span>
+                </a>
+                <a href="https://max.ru/u/f9LHodD0cOI9yd8R136sOP2ALQSDaRFgE-S-zUH3GTulveF6NcwaM0GSNzg" target="_blank" rel="noopener noreferrer" class="btn btn--ghost btn--block">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                    <path d="M7 17L17 7M17 7H8M17 7V16"/>
+                  </svg>
+                  <span>Открыть MAX</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="footer-brand__name">Gb-auto</span>
+        <span class="footer-brand__meta">Автосервис / шиномонтаж · Краснодар</span>
+      </div>
+
+      <div class="footer-center">
+        <p class="footer-disclaimer">Демо-концепт, не официальный сайт. Удалим по первой просьбе.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="tel:+79186783978" class="tabular">+7 918 678-39-78</a>
+        <a href="https://2gis.ru/krasnodar/firm/70000001025562511" target="_blank" rel="noopener noreferrer">Карточка в 2ГИС</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast-уведомление -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"/>
+    </svg>
+    <span id="toastText">Скопировано</span>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
